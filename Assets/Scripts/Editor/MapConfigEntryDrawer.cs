@@ -1,4 +1,5 @@
 using IdleTower.Data.Definitions;
+using IdleTower.Map;
 using IdleTower.Map.Behaviors;
 using UnityEditor;
 using UnityEngine;
@@ -6,7 +7,7 @@ using UnityEngine;
 namespace IdleTower.Editor
 {
     /// <summary>
-    /// Cell и Decals всегда. Site.Raid только если Cell.Behavior = Raid.
+    /// Sprite, Behavior и Decals всегда. DisplayName и Site.Raid только если Behavior = Raid.
     /// </summary>
     [CustomPropertyDrawer(typeof(MapConfigEntry))]
     public sealed class MapConfigEntryDrawer : PropertyDrawer
@@ -21,11 +22,13 @@ namespace IdleTower.Editor
             var h = EditorGUIUtility.singleLineHeight + Pad; // foldout
             h += Line(property.FindPropertyRelative("InstanceId"));
             h += Line(property.FindPropertyRelative("Coord"));
-            h += Line(property.FindPropertyRelative("Cell"));
+            h += EditorGUIUtility.singleLineHeight + Pad; // Sprite
+            h += Line(property.FindPropertyRelative("Behavior"));
             h += MapDecalSpriteField.GetHeight(property.FindPropertyRelative("Decals")) + Pad;
 
             if (IsRaidEntry(property))
             {
+                h += Line(property.FindPropertyRelative("DisplayName"));
                 var site = property.FindPropertyRelative("Site");
                 var raid = site?.FindPropertyRelative("Raid");
                 if (raid != null)
@@ -57,11 +60,13 @@ namespace IdleTower.Editor
 
             y = DrawProp(position, y, property.FindPropertyRelative("InstanceId"));
             y = DrawProp(position, y, property.FindPropertyRelative("Coord"));
-            y = DrawProp(position, y, property.FindPropertyRelative("Cell"));
+            y = DrawSprite(position, y, property.FindPropertyRelative("Sprite"));
+            y = DrawProp(position, y, property.FindPropertyRelative("Behavior"));
             y = DrawDecals(position, y, property.FindPropertyRelative("Decals"));
 
             if (IsRaidEntry(property))
             {
+                y = DrawProp(position, y, property.FindPropertyRelative("DisplayName"));
                 var raid = property.FindPropertyRelative("Site")?.FindPropertyRelative("Raid");
                 if (raid != null)
                     DrawProp(position, y, raid, includeChildren: true);
@@ -86,6 +91,17 @@ namespace IdleTower.Editor
             return y + h + Pad;
         }
 
+        private static float DrawSprite(Rect area, float y, SerializedProperty prop)
+        {
+            if (prop == null)
+                return y;
+
+            var h = EditorGUIUtility.singleLineHeight;
+            var rect = EditorGUI.IndentedRect(new Rect(area.x, y, area.width, h));
+            MapCellSpriteField.Draw(rect, prop);
+            return y + h + Pad;
+        }
+
         private static float DrawDecals(Rect area, float y, SerializedProperty prop)
         {
             if (prop == null)
@@ -106,9 +122,8 @@ namespace IdleTower.Editor
 
         private static bool IsRaidEntry(SerializedProperty entry)
         {
-            var cellProp = entry.FindPropertyRelative("Cell");
-            var cell = cellProp?.objectReferenceValue as MapCellDefinition;
-            return cell != null && cell.Behavior is RaidMapCellBehavior;
+            var behavior = entry.FindPropertyRelative("Behavior")?.objectReferenceValue as MapCellBehaviorBase;
+            return behavior is RaidMapCellBehavior;
         }
     }
 }

@@ -26,7 +26,7 @@ namespace IdleTower.Systems
             if (services == null || runtime == null || save == null)
                 return;
 
-            var behavior = runtime.Definition?.Behavior;
+            var behavior = runtime.Behavior;
             if (behavior == null)
                 return;
 

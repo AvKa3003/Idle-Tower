@@ -27,7 +27,15 @@ namespace IdleTower.Data.Definitions
         public string InstanceId;
 
         public Vector2Int Coord;
-        public MapCellDefinition Cell;
+
+        [Tooltip("Базовый спрайт клетки из Assets/Textures/Export/MapCells.")]
+        public Sprite Sprite;
+
+        [Tooltip("Поведение этого экземпляра клетки.")]
+        public MapCellBehaviorBase Behavior;
+
+        [Tooltip("Имя для UI (например окно набега).")]
+        public string DisplayName;
 
         [Tooltip("Спрайты поверх клетки, в порядке списка: первый снизу, последний сверху. Только картинка этого экземпляра, функционал не меняет.")]
         public Sprite[] Decals = Array.Empty<Sprite>();

@@ -13,7 +13,7 @@ namespace IdleTower.Map
         public virtual bool ShouldRevealNeighbors(MapCellRuntime runtime)
             => RevealsNeighborsWhenInteractive;
 
-        /// <summary>Спрайт вместо Definition.Sprite; null — брать из definition.</summary>
+        /// <summary>Спрайт вместо entry.Sprite; null — брать базовый спрайт клетки.</summary>
         public virtual Sprite GetDisplaySprite(MapCellRuntime runtime) => null;
 
         [SerializeField] private bool hasFunctionalClick = true;

@@ -1,4 +1,5 @@
 using IdleTower.Data.Definitions;
+using IdleTower.Map;
 using UnityEditor;
 using UnityEngine;
 
@@ -7,18 +8,20 @@ namespace IdleTower.Editor
     /// <summary>
     /// Правки массива MapConfig.entries через SerializedObject.
     /// Увеличение arraySize копирует предыдущий элемент — новая entry перезаписывается.
-    /// Brush: новый InstanceId и пустой Site. Sample: копия Cell, Decals и Site, новый InstanceId.
+    /// Brush: новый InstanceId, Sprite кисти, Behavior по умолчанию, пустые Decals/Site.
+    /// Sample: копия Sprite, Behavior, DisplayName, Decals и Site, новый InstanceId.
     /// </summary>
     internal static class MapConfigEntriesEditor
     {
         public static bool TryPaintCell(
             SerializedObject so,
             Vector2Int coord,
-            MapCellDefinition definition,
+            Sprite sprite,
+            MapCellBehaviorBase behavior,
             out string instanceId)
         {
             instanceId = string.Empty;
-            if (so == null || definition == null)
+            if (so == null || sprite == null)
                 return false;
 
             so.Update();
@@ -26,22 +29,27 @@ namespace IdleTower.Editor
             if (entries == null)
                 return false;
 
-            // Занятый coord не меняется: тип клетки через Paint не заменяется.
+            // Занятый coord не меняется: через Paint не заменяется.
             if (FindIndexByCoord(entries, coord) >= 0)
                 return false;
 
             instanceId = MapConfigInstanceIdUtility.CreateInstanceId();
             var newIndex = entries.arraySize;
             entries.arraySize = newIndex + 1;
-            WriteNewEntry(entries.GetArrayElementAtIndex(newIndex), coord, definition, instanceId);
+            WriteNewEntry(
+                entries.GetArrayElementAtIndex(newIndex),
+                coord,
+                sprite,
+                behavior,
+                instanceId);
             so.ApplyModifiedProperties();
             return true;
         }
 
         /// <summary>
-        /// Удаляет entries без MapCellDefinition. Координата снова пустая: в карту они не входят.
+        /// Удаляет entries без Sprite. Координата снова пустая: в карту они не входят.
         /// </summary>
-        public static int RemoveEntriesWithoutCell(SerializedObject so)
+        public static int RemoveEntriesWithoutSprite(SerializedObject so)
         {
             if (so == null)
                 return 0;
@@ -54,8 +62,8 @@ namespace IdleTower.Editor
             var removed = 0;
             for (var i = entries.arraySize - 1; i >= 0; i--)
             {
-                var cell = entries.GetArrayElementAtIndex(i).FindPropertyRelative("Cell");
-                if (cell != null && cell.objectReferenceValue != null)
+                var sprite = entries.GetArrayElementAtIndex(i).FindPropertyRelative("Sprite");
+                if (sprite != null && sprite.objectReferenceValue != null)
                     continue;
 
                 entries.DeleteArrayElementAtIndex(i);
@@ -69,7 +77,7 @@ namespace IdleTower.Editor
         }
 
         /// <summary>
-        /// Пустой coord получает копию шаблона: Cell, Decals и Site те же, InstanceId новый.
+        /// Пустой coord получает копию шаблона: Sprite, Behavior, DisplayName, Decals и Site те же, InstanceId новый.
         /// </summary>
         public static bool TryPaintCopy(
             SerializedObject so,
@@ -248,8 +256,8 @@ namespace IdleTower.Editor
             for (var i = 0; i < entries.arraySize; i++)
             {
                 var entry = entries.GetArrayElementAtIndex(i);
-                var cell = entry.FindPropertyRelative("Cell");
-                if (cell == null || cell.objectReferenceValue == null)
+                var sprite = entry.FindPropertyRelative("Sprite");
+                if (sprite == null || sprite.objectReferenceValue == null)
                     continue;
 
                 var c = entry.FindPropertyRelative("Coord");
@@ -275,12 +283,17 @@ namespace IdleTower.Editor
         private static void WriteNewEntry(
             SerializedProperty entry,
             Vector2Int coord,
-            MapCellDefinition definition,
+            Sprite sprite,
+            MapCellBehaviorBase behavior,
             string instanceId)
         {
             entry.FindPropertyRelative("InstanceId").stringValue = instanceId;
             entry.FindPropertyRelative("Coord").vector2IntValue = coord;
-            entry.FindPropertyRelative("Cell").objectReferenceValue = definition;
+            entry.FindPropertyRelative("Sprite").objectReferenceValue = sprite;
+            entry.FindPropertyRelative("Behavior").objectReferenceValue = behavior;
+            var displayName = entry.FindPropertyRelative("DisplayName");
+            if (displayName != null)
+                displayName.stringValue = string.Empty;
             var decals = entry.FindPropertyRelative("Decals");
             if (decals != null && decals.isArray)
                 decals.arraySize = 0;

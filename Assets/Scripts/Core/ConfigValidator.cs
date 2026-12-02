@@ -192,19 +192,12 @@ namespace IdleTower.Core
                         homeIndex = i;
                 }
 
-                var cell = entry.Cell;
-                if (cell == null)
-                {
-                    errors.Add($"{path}.Cell = null.");
-                    continue;
-                }
+                if (entry.Sprite == null)
+                    errors.Add($"{path}.Sprite = null.");
 
-                if (cell.Id.IsEmpty)
-                    errors.Add($"{path} ('{cell.name}'): пустой Cell.Id.");
-
-                if (cell.Behavior == null)
-                    errors.Add($"{path} ('{cell.name}'): Behavior не назначен.");
-                else if (cell.Behavior is RaidMapCellBehavior)
+                if (entry.Behavior == null)
+                    errors.Add($"{path}.Behavior = null.");
+                else if (entry.Behavior is RaidMapCellBehavior)
                     ValidateRaidMapEntry(entries[i], path, knownResourceIds, errors);
             }
 
@@ -213,8 +206,8 @@ namespace IdleTower.Core
 
             if (homeIndex >= 0)
             {
-                var homeCell = entries[homeIndex].Cell;
-                if (homeCell?.Behavior != null && homeCell.Behavior is not HomeMapCellBehavior)
+                var homeBehavior = entries[homeIndex].Behavior;
+                if (homeBehavior != null && homeBehavior is not HomeMapCellBehavior)
                 {
                     errors.Add(
                         $"{EntryPath(homeIndex, entries[homeIndex])}: " +
@@ -223,16 +216,14 @@ namespace IdleTower.Core
             }
         }
 
-        /// <summary>Путь ошибки по клетке: индекс, координата, id определения и InstanceId.</summary>
+        /// <summary>Путь ошибки по клетке: индекс, координата, имя спрайта и InstanceId.</summary>
         private static string EntryPath(int index, MapConfigEntry entry)
         {
-            var cellId = entry.Cell != null && !entry.Cell.Id.IsEmpty
-                ? entry.Cell.Id.Value
-                : "?";
+            var spriteName = entry.Sprite != null ? entry.Sprite.name : "?";
             var instanceId = string.IsNullOrWhiteSpace(entry.InstanceId)
                 ? "?"
                 : entry.InstanceId;
-            return $"MapConfig.Entries[{index}] (Coord={entry.Coord} Id={cellId} InstanceId={instanceId})";
+            return $"MapConfig.Entries[{index}] (Coord={entry.Coord} Sprite={spriteName} InstanceId={instanceId})";
         }
 
         private static void ValidateRaidMapEntry(

@@ -7,12 +7,12 @@ namespace IdleTower.Data.Definitions
 {
     /// <summary>
     /// Per-entry данные клетки на карте (не шаблон Behavior).
-    /// Заполняется секция, соответствующая типу Behavior у MapCellDefinition.
+    /// Заполняется секция, соответствующая типу Behavior у entry.
     /// </summary>
     [Serializable]
     public class MapCellSiteConfig
     {
-        [Tooltip("Если Cell.Behavior = RaidMapCellBehavior.")]
+        [Tooltip("Если Behavior = RaidMapCellBehavior.")]
         public RaidSiteConfig Raid;
 
         // Позже: OneShot, Decorative overrides и т.п.

@@ -49,7 +49,7 @@ namespace IdleTower.Editor
                 return null;
 
             var target = property.serializedObject.targetObject;
-            var key = (target != null ? target.GetInstanceID() : 0) + ":" + property.propertyPath;
+            var key = (target != null ? target.GetEntityId().ToString() : "0") + ":" + property.propertyPath;
             if (Lists.TryGetValue(key, out var cached)
                 && cached.serializedProperty != null
                 && cached.serializedProperty.serializedObject == property.serializedObject)

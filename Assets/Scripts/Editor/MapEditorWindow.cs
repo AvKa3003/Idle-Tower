@@ -47,7 +47,7 @@ namespace IdleTower.Editor
         [System.NonSerialized] private int _revealOutlineWidth = -1;
         [System.NonSerialized] private int _revealOutlineHeight = -1;
         private MapEditTool _tool = MapEditTool.Select;
-        private MapCellDefinition _paintDefinition;
+        private Sprite _paintSprite;
         private string _templateInstanceId = string.Empty;
         private bool _strokeActive;
         private Vector2Int? _lastStrokeCoord;
@@ -87,7 +87,7 @@ namespace IdleTower.Editor
             autoRepaintOnSceneChange = true;
             if (_config != null && _serializedConfig == null)
                 _serializedConfig = new SerializedObject(_config);
-            DropCellsWithoutDefinition();
+            DropCellsWithoutSprite();
             Undo.undoRedoPerformed += OnUndoRedo;
             SyncUnsavedFlag();
             PublishSelection(false);
@@ -195,7 +195,7 @@ namespace IdleTower.Editor
                     "• Erase: ЛКМ / drag\n" +
                     "• Move: ЛКМ pick → ЛКМ пустой coord (занято — запрет)\n" +
                     "• Esc: снять select\n" +
-                    "• Drag MapCellDefinition на coord: add / replace Cell\n" +
+                    "• Drag Sprite из MapCells на coord: Paint\n" +
                     "• Назначить карту: ObjectField или drag MapConfig в окно\n" +
                     "• Center View: сброс пана, карта по центру окна\n" +
                     "• Debug: рамка reveal (бирюза — включён, фиолетовый — выключен)");
@@ -222,11 +222,7 @@ namespace IdleTower.Editor
                 using (new EditorGUI.DisabledScope(templateActive))
                 {
                     EditorGUI.BeginChangeCheck();
-                    _paintDefinition = (MapCellDefinition)EditorGUILayout.ObjectField(
-                        _paintDefinition,
-                        typeof(MapCellDefinition),
-                        false,
-                        GUILayout.MinWidth(160f));
+                    _paintSprite = MapCellSpriteField.LayoutBrush(_paintSprite);
                     if (EditorGUI.EndChangeCheck())
                         Repaint();
                 }
@@ -244,11 +240,9 @@ namespace IdleTower.Editor
                 GUILayout.FlexibleSpace();
                 if (!templateActive)
                 {
-                    var brushLabel = _paintDefinition == null
+                    var brushLabel = _paintSprite == null
                         ? "для Paint и drop"
-                        : string.IsNullOrEmpty(_paintDefinition.DisplayName)
-                            ? _paintDefinition.name
-                            : _paintDefinition.DisplayName;
+                        : _paintSprite.name;
                     GUILayout.Label(brushLabel, EditorStyles.miniLabel);
                 }
             }
@@ -604,16 +598,16 @@ namespace IdleTower.Editor
                 if (content.x < minX || content.x > maxX || content.y < minY || content.y > maxY)
                     continue;
 
-                var cell = entry.FindPropertyRelative("Cell").objectReferenceValue as MapCellDefinition;
-                if (cell == null)
+                var sprite = entry.FindPropertyRelative("Sprite")?.objectReferenceValue as Sprite;
+                if (sprite == null)
                     continue;
 
-                var behavior = cell.Behavior;
+                var behavior = entry.FindPropertyRelative("Behavior")?.objectReferenceValue as MapCellBehaviorBase;
                 _drawBuffer.Add(new PreviewCell
                 {
                     Coord = coord,
                     InstanceId = entry.FindPropertyRelative("InstanceId").stringValue ?? string.Empty,
-                    Sprite = cell.Sprite,
+                    Sprite = sprite,
                     Decals = ReadDecals(entry),
                     ContentPos = content,
                     HasBehavior = behavior != null,
@@ -637,9 +631,9 @@ namespace IdleTower.Editor
                 if (!TryGetTemplateVisual(out sprite, out decals))
                     return;
             }
-            else if (_paintDefinition != null)
+            else if (_paintSprite != null)
             {
-                sprite = _paintDefinition.Sprite;
+                sprite = _paintSprite;
             }
             else
             {
@@ -843,8 +837,7 @@ namespace IdleTower.Editor
                 if (id == null || id.stringValue != _templateInstanceId)
                     continue;
 
-                var cell = entry.FindPropertyRelative("Cell").objectReferenceValue as MapCellDefinition;
-                sprite = cell != null ? cell.Sprite : null;
+                sprite = entry.FindPropertyRelative("Sprite")?.objectReferenceValue as Sprite;
                 decals = ReadDecals(entry);
                 return sprite != null || decals != null;
             }
@@ -1008,10 +1001,10 @@ namespace IdleTower.Editor
             if (e.type != EventType.DragUpdated && e.type != EventType.DragPerform)
                 return false;
 
-            var definition = FindDragged<MapCellDefinition>();
+            var draggedSprite = FindDraggedMapCellSprite();
             var config = FindDragged<MapConfig>();
 
-            if (definition != null && _config != null && _serializedConfig != null)
+            if (draggedSprite != null && _config != null && _serializedConfig != null)
             {
                 if (!string.IsNullOrEmpty(_templateInstanceId))
                 {
@@ -1027,7 +1020,7 @@ namespace IdleTower.Editor
                 if (e.type == EventType.DragPerform)
                 {
                     DragAndDrop.AcceptDrag();
-                    _paintDefinition = definition;
+                    _paintSprite = draggedSprite;
                     var mutated = PaintAt(_hoverCoord.Value);
                     e.Use();
                     Repaint();
@@ -1187,9 +1180,9 @@ namespace IdleTower.Editor
             if (!string.IsNullOrEmpty(_templateInstanceId))
                 return PaintFromTemplate(coord);
 
-            if (_paintDefinition == null)
+            if (_paintSprite == null)
             {
-                _statusHint = "Paint: назначь Brush (MapCellDefinition).";
+                _statusHint = "Paint: назначь Brush (Sprite из MapCells).";
                 return false;
             }
 
@@ -1200,7 +1193,11 @@ namespace IdleTower.Editor
             }
 
             if (!MapConfigEntriesEditor.TryPaintCell(
-                    _serializedConfig, coord, _paintDefinition, out var instanceId))
+                    _serializedConfig,
+                    coord,
+                    _paintSprite,
+                    MapDefaultPaintBehavior.FindOrWarn(),
+                    out var instanceId))
                 return false;
 
             SetSelectedInstanceId(instanceId, true);
@@ -1302,10 +1299,10 @@ namespace IdleTower.Editor
             _statusHint = $"homeCoord = {coord}";
             if (_coordToEntry.TryGetValue(coord, out var homeIndex))
             {
-                var cell = _serializedConfig.FindProperty("entries")
+                var behavior = _serializedConfig.FindProperty("entries")
                     ?.GetArrayElementAtIndex(homeIndex)
-                    .FindPropertyRelative("Cell").objectReferenceValue as MapCellDefinition;
-                if (cell?.Behavior is not HomeMapCellBehavior)
+                    .FindPropertyRelative("Behavior").objectReferenceValue as MapCellBehaviorBase;
+                if (behavior is not HomeMapCellBehavior)
                     _statusHint += " (нужен HomeMapCellBehavior)";
             }
 
@@ -1383,6 +1380,32 @@ namespace IdleTower.Editor
             return null;
         }
 
+        private static Sprite FindDraggedMapCellSprite()
+        {
+            var refs = DragAndDrop.objectReferences;
+            if (refs == null)
+                return null;
+
+            for (var i = 0; i < refs.Length; i++)
+            {
+                if (refs[i] is Sprite sprite && MapCellSpriteField.IsInFolder(sprite))
+                    return sprite;
+
+                var path = AssetDatabase.GetAssetPath(refs[i]);
+                if (string.IsNullOrEmpty(path) || !MapCellSpriteField.IsInFolderPath(path))
+                    continue;
+
+                var assets = AssetDatabase.LoadAllAssetsAtPath(path);
+                for (var a = 0; a < assets.Length; a++)
+                {
+                    if (assets[a] is Sprite fromTexture)
+                        return fromTexture;
+                }
+            }
+
+            return null;
+        }
+
         private Vector2 ContentToView(Vector2 content, Vector2 viewCenter)
         {
             // UI Y вверх → GUI Y вниз. Round — стыки pixel-art без субпиксельных щелей.
@@ -1404,7 +1427,7 @@ namespace IdleTower.Editor
             if (_serializedConfig == null)
                 return;
 
-            DropCellsWithoutDefinition();
+            DropCellsWithoutSprite();
             _serializedConfig.Update();
             var entries = _serializedConfig.FindProperty("entries");
             if (entries == null || !entries.isArray)
@@ -1412,8 +1435,11 @@ namespace IdleTower.Editor
 
             for (var i = 0; i < entries.arraySize; i++)
             {
-                var coord = entries.GetArrayElementAtIndex(i)
-                    .FindPropertyRelative("Coord").vector2IntValue;
+                var entry = entries.GetArrayElementAtIndex(i);
+                if (entry.FindPropertyRelative("Sprite")?.objectReferenceValue == null)
+                    continue;
+
+                var coord = entry.FindPropertyRelative("Coord").vector2IntValue;
                 _coordToEntry[coord] = i;
             }
         }
@@ -1474,7 +1500,7 @@ namespace IdleTower.Editor
             }
 
             _serializedConfig = new SerializedObject(_config);
-            var removed = DropCellsWithoutDefinition();
+            var removed = DropCellsWithoutSprite();
             var filled = MapConfigInstanceIdUtility.FillEmptyInstanceIds(_serializedConfig);
             _serializedConfig.Update();
 
@@ -1500,7 +1526,7 @@ namespace IdleTower.Editor
             if (_config == null || _serializedConfig == null)
                 return;
 
-            DropCellsWithoutDefinition();
+            DropCellsWithoutSprite();
             _serializedConfig.ApplyModifiedPropertiesWithoutUndo();
             EditorUtility.SetDirty(_config);
             AssetDatabase.SaveAssets();
@@ -1550,24 +1576,24 @@ namespace IdleTower.Editor
             _lastStrokeCoord = null;
             _statusHint = string.Empty;
             ClearSessionDirty();
-            DropCellsWithoutDefinition();
+            DropCellsWithoutSprite();
             PublishSelection(false);
             ActiveEditorTracker.sharedTracker.ForceRebuild();
         }
 
-        /// <summary>Клетка без MapCellDefinition в сессию не входит. Save пишет массив уже без неё.</summary>
-        private int DropCellsWithoutDefinition()
+        /// <summary>Клетка без Sprite в сессию не входит. Save пишет массив уже без неё.</summary>
+        private int DropCellsWithoutSprite()
         {
             if (_serializedConfig == null)
                 return 0;
 
-            var removed = MapConfigEntriesEditor.RemoveEntriesWithoutCell(_serializedConfig);
+            var removed = MapConfigEntriesEditor.RemoveEntriesWithoutSprite(_serializedConfig);
             if (removed <= 0)
                 return 0;
 
             MarkSessionDirty();
             Debug.Log(
-                $"[MapEditor] Убраны клетки без MapCellDefinition: {removed}. " +
+                $"[MapEditor] Убраны клетки без Sprite: {removed}. " +
                 "Save запишет карту без них.");
             return removed;
         }
@@ -1653,7 +1679,7 @@ namespace IdleTower.Editor
                 return;
 
             _serializedConfig?.Update();
-            DropCellsWithoutDefinition();
+            DropCellsWithoutSprite();
             if (EditorUtility.IsDirty(_config))
                 MarkSessionDirty();
             else

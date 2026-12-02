@@ -9,7 +9,9 @@ namespace IdleTower.Data.Runtime
         /// <summary>Стабильный id экземпляра с MapConfigEntry (сейв / move).</summary>
         public string InstanceId { get; }
 
-        public MapCellDefinition Definition { get; }
+        public Sprite Sprite { get; }
+        public MapCellBehaviorBase Behavior { get; }
+        public string DisplayName { get; }
         public MapPresence Presence { get; set; }
         public MapCellRuntimeState BehaviorState { get; set; }
 
@@ -23,13 +25,17 @@ namespace IdleTower.Data.Runtime
 
         public MapCellRuntime(
             string instanceId,
-            MapCellDefinition definition,
+            Sprite sprite,
+            MapCellBehaviorBase behavior,
+            string displayName,
             MapCellRuntimeState behaviorState,
             MapCellSiteConfig site = null,
             Sprite[] decals = null)
         {
             InstanceId = instanceId ?? string.Empty;
-            Definition = definition;
+            Sprite = sprite;
+            Behavior = behavior;
+            DisplayName = displayName ?? string.Empty;
             BehaviorState = behaviorState ?? MapCellRuntimeState.Empty;
             Site = site;
             Decals = decals;

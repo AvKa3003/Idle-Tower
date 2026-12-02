@@ -1,4 +1,5 @@
 using IdleTower.Data.Definitions;
+using IdleTower.Map;
 using IdleTower.Map.Behaviors;
 using UnityEditor;
 using UnityEngine;
@@ -111,16 +112,18 @@ namespace IdleTower.Editor
                 "Координату меняй инструментом Move в Map Editor.",
                 EditorStyles.miniLabel);
 
-            var cellProp = entry.FindPropertyRelative("Cell");
-            EditorGUILayout.PropertyField(cellProp);
+            MapCellSpriteField.Layout(entry.FindPropertyRelative("Sprite"));
+            EditorGUILayout.PropertyField(entry.FindPropertyRelative("Behavior"));
             MapDecalSpriteField.Layout(entry.FindPropertyRelative("Decals"));
 
-            if (!IsRaid(cellProp))
-                return;
-
-            var raid = entry.FindPropertyRelative("Site")?.FindPropertyRelative("Raid");
-            if (raid != null)
-                EditorGUILayout.PropertyField(raid, true);
+            var behavior = entry.FindPropertyRelative("Behavior")?.objectReferenceValue as MapCellBehaviorBase;
+            if (behavior is RaidMapCellBehavior)
+            {
+                EditorGUILayout.PropertyField(entry.FindPropertyRelative("DisplayName"));
+                var raid = entry.FindPropertyRelative("Site")?.FindPropertyRelative("Raid");
+                if (raid != null)
+                    EditorGUILayout.PropertyField(raid, true);
+            }
         }
 
         private static void DrawMapSettings(SerializedObject so)
@@ -130,12 +133,6 @@ namespace IdleTower.Editor
             EditorGUILayout.PropertyField(so.FindProperty("interactionRadius"));
             EditorGUILayout.PropertyField(so.FindProperty("visionRadius"));
             EditorGUILayout.PropertyField(so.FindProperty("neighborMode"));
-        }
-
-        private static bool IsRaid(SerializedProperty cellProp)
-        {
-            var cell = cellProp?.objectReferenceValue as MapCellDefinition;
-            return cell != null && cell.Behavior is RaidMapCellBehavior;
         }
 
         private static void NotifyWindow(MapConfig config)

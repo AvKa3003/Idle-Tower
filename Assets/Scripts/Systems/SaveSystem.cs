@@ -142,7 +142,7 @@ namespace IdleTower.Systems
             foreach (var pair in _services.Map.State.Cells)
             {
                 var runtime = pair.Value;
-                var behavior = runtime.Definition?.Behavior;
+                var behavior = runtime.Behavior;
                 if (behavior == null)
                     continue;
 

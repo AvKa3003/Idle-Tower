@@ -23,13 +23,13 @@ namespace IdleTower.Data.Runtime
             for (var i = 0; i < config.Entries.Length; i++)
             {
                 var entry = config.Entries[i];
-                if (entry.Cell == null)
+                if (entry.Sprite == null)
                     continue;
 
                 if (_cells.ContainsKey(entry.Coord))
                     continue;
 
-                var behavior = entry.Cell.Behavior;
+                var behavior = entry.Behavior;
                 var state = behavior != null
                     ? behavior.CreateDefaultState()
                     : MapCellRuntimeState.Empty;
@@ -43,7 +43,9 @@ namespace IdleTower.Data.Runtime
 
                 _cells[entry.Coord] = new MapCellRuntime(
                     entry.InstanceId,
-                    entry.Cell,
+                    entry.Sprite,
+                    behavior,
+                    entry.DisplayName,
                     state,
                     entry.Site,
                     entry.Decals);

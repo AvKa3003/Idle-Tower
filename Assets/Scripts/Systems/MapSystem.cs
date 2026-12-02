@@ -152,11 +152,11 @@ namespace IdleTower.Systems
             if (runtime.Presence != MapPresence.Interactive)
                 return MapCellClickResult.None;
 
-            var behavior = runtime.Definition?.Behavior;
+            var behavior = runtime.Behavior;
             if (behavior == null)
                 return MapCellClickResult.None;
 
-            var ctx = new MapCellBehaviorContext(coord, runtime.Definition, runtime, _services);
+            var ctx = new MapCellBehaviorContext(coord, runtime, _services);
             return behavior.OnClicked(ctx);
         }
 
@@ -287,10 +287,10 @@ namespace IdleTower.Systems
 
             string runtimeTitle(Vector2Int c)
             {
-                if (State.TryGet(c, out var rt) && rt.Definition != null
-                    && !string.IsNullOrWhiteSpace(rt.Definition.DisplayName))
+                if (State.TryGet(c, out var rt)
+                    && !string.IsNullOrWhiteSpace(rt.DisplayName))
                 {
-                    return rt.Definition.DisplayName;
+                    return rt.DisplayName;
                 }
 
                 return "Набег";
@@ -300,7 +300,7 @@ namespace IdleTower.Systems
         public bool TryGetCellDisplay(Vector2Int coord, out MapCellDisplayInfo info)
         {
             info = default;
-            if (!State.TryGet(coord, out var runtime) || runtime.Definition == null)
+            if (!State.TryGet(coord, out var runtime) || runtime.Sprite == null)
                 return false;
 
             info = BuildDisplay(coord, runtime);
@@ -312,7 +312,7 @@ namespace IdleTower.Systems
             foreach (var pair in State.Cells)
             {
                 var runtime = pair.Value;
-                if (runtime?.Definition == null)
+                if (runtime?.Sprite == null)
                     continue;
 
                 yield return BuildDisplay(pair.Key, runtime);
@@ -321,13 +321,12 @@ namespace IdleTower.Systems
 
         private MapCellDisplayInfo BuildDisplay(Vector2Int coord, MapCellRuntime runtime)
         {
-            var behavior = runtime.Definition.Behavior;
+            var behavior = runtime.Behavior;
             var overrideSprite = behavior != null ? behavior.GetDisplaySprite(runtime) : null;
-            var sprite = overrideSprite != null ? overrideSprite : runtime.Definition.Sprite;
+            var sprite = overrideSprite != null ? overrideSprite : runtime.Sprite;
 
             return new MapCellDisplayInfo(
                 coord,
-                runtime.Definition,
                 runtime.Presence,
                 HasFunctionalClick(runtime),
                 CanAcceptClick(runtime),
@@ -527,7 +526,7 @@ namespace IdleTower.Systems
             out RaidMapCellBehaviorState state,
             out RaidSiteConfig site)
         {
-            behavior = runtime?.Definition?.Behavior as RaidMapCellBehavior;
+            behavior = runtime?.Behavior as RaidMapCellBehavior;
             state = runtime?.BehaviorState as RaidMapCellBehaviorState;
             site = runtime?.RaidSite;
             if (behavior == null)
@@ -545,7 +544,7 @@ namespace IdleTower.Systems
 
         private static bool HasFunctionalClick(MapCellRuntime runtime)
         {
-            var behavior = runtime?.Definition?.Behavior;
+            var behavior = runtime?.Behavior;
             return behavior != null && behavior.HasFunctionalClick;
         }
 
@@ -589,7 +588,7 @@ namespace IdleTower.Systems
 
         private static bool IsExpander(MapCellRuntime runtime)
         {
-            var behavior = runtime?.Definition?.Behavior;
+            var behavior = runtime?.Behavior;
             return behavior != null && behavior.ShouldRevealNeighbors(runtime);
         }
 
@@ -640,7 +639,6 @@ namespace IdleTower.Systems
     public readonly struct MapCellDisplayInfo
     {
         public Vector2Int Coord { get; }
-        public MapCellDefinition Definition { get; }
         public MapPresence Presence { get; }
         public bool HasFunctionalClick { get; }
         public bool CanClick { get; }
@@ -649,7 +647,6 @@ namespace IdleTower.Systems
 
         public MapCellDisplayInfo(
             Vector2Int coord,
-            MapCellDefinition definition,
             MapPresence presence,
             bool hasFunctionalClick,
             bool canClick,
@@ -657,7 +654,6 @@ namespace IdleTower.Systems
             Sprite[] decals)
         {
             Coord = coord;
-            Definition = definition;
             Presence = presence;
             HasFunctionalClick = hasFunctionalClick;
             CanClick = canClick;
