@@ -6,7 +6,7 @@ using UnityEngine;
 namespace IdleTower.Editor
 {
     /// <summary>
-    /// Cell и Decal всегда. Site.Raid только если Cell.Behavior = Raid.
+    /// Cell и Decals всегда. Site.Raid только если Cell.Behavior = Raid.
     /// </summary>
     [CustomPropertyDrawer(typeof(MapConfigEntry))]
     public sealed class MapConfigEntryDrawer : PropertyDrawer
@@ -22,7 +22,7 @@ namespace IdleTower.Editor
             h += Line(property.FindPropertyRelative("InstanceId"));
             h += Line(property.FindPropertyRelative("Coord"));
             h += Line(property.FindPropertyRelative("Cell"));
-            h += Line(property.FindPropertyRelative("Decal"));
+            h += MapDecalSpriteField.GetHeight(property.FindPropertyRelative("Decals")) + Pad;
 
             if (IsRaidEntry(property))
             {
@@ -58,7 +58,7 @@ namespace IdleTower.Editor
             y = DrawProp(position, y, property.FindPropertyRelative("InstanceId"));
             y = DrawProp(position, y, property.FindPropertyRelative("Coord"));
             y = DrawProp(position, y, property.FindPropertyRelative("Cell"));
-            y = DrawDecal(position, y, property.FindPropertyRelative("Decal"));
+            y = DrawDecals(position, y, property.FindPropertyRelative("Decals"));
 
             if (IsRaidEntry(property))
             {
@@ -86,13 +86,14 @@ namespace IdleTower.Editor
             return y + h + Pad;
         }
 
-        private static float DrawDecal(Rect area, float y, SerializedProperty prop)
+        private static float DrawDecals(Rect area, float y, SerializedProperty prop)
         {
             if (prop == null)
                 return y;
 
-            var h = EditorGUIUtility.singleLineHeight;
-            MapDecalSpriteField.Draw(new Rect(area.x, y, area.width, h), prop);
+            var h = MapDecalSpriteField.GetHeight(prop);
+            var rect = EditorGUI.IndentedRect(new Rect(area.x, y, area.width, h));
+            MapDecalSpriteField.Draw(rect, prop);
             return y + h + Pad;
         }
 

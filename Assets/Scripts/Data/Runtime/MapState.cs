@@ -46,7 +46,7 @@ namespace IdleTower.Data.Runtime
                     entry.Cell,
                     state,
                     entry.Site,
-                    entry.Decal);
+                    entry.Decals);
             }
         }
 

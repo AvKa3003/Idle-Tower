@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using IdleTower.Map;
 using UnityEngine;
 using UnityEngine.UI;
@@ -12,7 +13,7 @@ namespace IdleTower.UI.Views
         [SerializeField] private Button button;
         [SerializeField] private CanvasGroup canvasGroup;
 
-        private Image _decal;
+        private readonly List<Image> _decals = new();
 
         [SerializeField] [Range(0f, 1f)] private float visibleOnlyDimAlpha = 0.75f;
 
@@ -48,7 +49,7 @@ namespace IdleTower.UI.Views
         public void Setup(
             Vector2Int coord,
             Sprite sprite,
-            Sprite decal,
+            Sprite[] decals,
             MapPresence presence,
             bool hasFunctionalClick,
             bool canClick)
@@ -67,7 +68,7 @@ namespace IdleTower.UI.Views
                 icon.color = tint;
             }
 
-            ApplyDecal(decal, tint);
+            ApplyDecals(decals, tint);
             ApplyIconToFootprint();
 
             // Затемнение VisibleOnly — цвет спрайта. Прямоугольник CanvasGroup не показывается.
@@ -111,40 +112,48 @@ namespace IdleTower.UI.Views
             ApplyIconToFootprint();
         }
 
-        /// <summary>Декаль поверх спрайта клетки, клики не перехватывает.</summary>
-        private void ApplyDecal(Sprite sprite, Color tint)
+        /// <summary>Декали поверх спрайта клетки, в порядке списка. Клики не перехватывают.</summary>
+        private void ApplyDecals(Sprite[] decals, Color tint)
         {
-            if (sprite == null)
+            var visible = 0;
+            if (decals != null)
             {
-                if (_decal != null)
-                    _decal.enabled = false;
-                return;
+                for (var i = 0; i < decals.Length; i++)
+                {
+                    if (decals[i] == null)
+                        continue;
+
+                    var image = EnsureDecalImage(visible);
+                    if (image == null)
+                        return;
+
+                    image.enabled = true;
+                    image.sprite = decals[i];
+                    image.color = tint;
+                    image.raycastTarget = false;
+                    image.transform.SetAsLastSibling();
+                    visible++;
+                }
             }
 
-            var image = EnsureDecalImage();
-            if (image == null)
-                return;
-
-            image.enabled = true;
-            image.sprite = sprite;
-            image.color = tint;
-            image.raycastTarget = false;
+            for (var i = visible; i < _decals.Count; i++)
+                _decals[i].enabled = false;
         }
 
-        private Image EnsureDecalImage()
+        private Image EnsureDecalImage(int index)
         {
-            if (_decal != null)
-                return _decal;
+            if (index < _decals.Count)
+                return _decals[index];
 
             if (icon == null)
                 return null;
 
             var go = new GameObject("Decal", typeof(RectTransform), typeof(CanvasRenderer), typeof(Image));
             go.transform.SetParent(icon.transform.parent, false);
-            go.transform.SetAsLastSibling();
-            _decal = go.GetComponent<Image>();
-            _decal.raycastTarget = false;
-            return _decal;
+            var image = go.GetComponent<Image>();
+            image.raycastTarget = false;
+            _decals.Add(image);
+            return image;
         }
 
         /// <summary>
@@ -157,7 +166,8 @@ namespace IdleTower.UI.Views
 
             var footprintHeight = root.rect.height;
             PlaceOnFootprint(icon, footprintHeight);
-            PlaceOnFootprint(_decal, footprintHeight);
+            for (var i = 0; i < _decals.Count; i++)
+                PlaceOnFootprint(_decals[i], footprintHeight);
         }
 
         private static void PlaceOnFootprint(Image image, float footprintHeight)

@@ -166,7 +166,7 @@ namespace IdleTower.UI.Views
                 cell.Setup(
                     info.Coord,
                     sprite,
-                    isFog ? null : info.Decal,
+                    isFog ? null : info.Decals,
                     info.Presence,
                     info.HasFunctionalClick,
                     !isFog && info.CanClick);

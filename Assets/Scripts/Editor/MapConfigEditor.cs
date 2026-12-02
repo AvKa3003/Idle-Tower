@@ -113,7 +113,7 @@ namespace IdleTower.Editor
 
             var cellProp = entry.FindPropertyRelative("Cell");
             EditorGUILayout.PropertyField(cellProp);
-            MapDecalSpriteField.Layout(entry.FindPropertyRelative("Decal"));
+            MapDecalSpriteField.Layout(entry.FindPropertyRelative("Decals"));
 
             if (!IsRaid(cellProp))
                 return;

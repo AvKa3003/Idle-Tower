@@ -7,7 +7,7 @@ namespace IdleTower.Editor
     /// <summary>
     /// Правки массива MapConfig.entries через SerializedObject.
     /// Увеличение arraySize копирует предыдущий элемент — новая entry перезаписывается.
-    /// Brush: новый InstanceId и пустой Site. Sample: копия Cell, Decal и Site, новый InstanceId.
+    /// Brush: новый InstanceId и пустой Site. Sample: копия Cell, Decals и Site, новый InstanceId.
     /// </summary>
     internal static class MapConfigEntriesEditor
     {
@@ -69,7 +69,7 @@ namespace IdleTower.Editor
         }
 
         /// <summary>
-        /// Пустой coord получает копию шаблона: Cell, Decal и Site те же, InstanceId новый.
+        /// Пустой coord получает копию шаблона: Cell, Decals и Site те же, InstanceId новый.
         /// </summary>
         public static bool TryPaintCopy(
             SerializedObject so,
@@ -281,9 +281,9 @@ namespace IdleTower.Editor
             entry.FindPropertyRelative("InstanceId").stringValue = instanceId;
             entry.FindPropertyRelative("Coord").vector2IntValue = coord;
             entry.FindPropertyRelative("Cell").objectReferenceValue = definition;
-            var decal = entry.FindPropertyRelative("Decal");
-            if (decal != null)
-                decal.objectReferenceValue = null;
+            var decals = entry.FindPropertyRelative("Decals");
+            if (decals != null && decals.isArray)
+                decals.arraySize = 0;
             ResetSite(entry.FindPropertyRelative("Site"));
         }
 

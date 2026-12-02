@@ -61,7 +61,7 @@ namespace IdleTower.Editor
             public Vector2Int Coord;
             public string InstanceId;
             public Sprite Sprite;
-            public Sprite Decal;
+            public Sprite[] Decals;
             public Vector2 ContentPos;
             public bool Ghost;
             public bool HasBehavior;
@@ -418,24 +418,14 @@ namespace IdleTower.Editor
                         var prevColor = GUI.color;
                         GUI.color = new Color(1f, 1f, 1f, 0.4f);
                         DrawCellSprite(cell, rect, viewCenter);
-                        if (cell.Decal != null)
-                        {
-                            var ghostDecal = cell;
-                            ghostDecal.Sprite = cell.Decal;
-                            DrawCellSprite(ghostDecal, rect, viewCenter);
-                        }
+                        DrawCellDecals(cell, rect, viewCenter);
 
                         GUI.color = prevColor;
                         continue;
                     }
 
                     DrawCellSprite(cell, rect, viewCenter);
-                    if (cell.Decal != null)
-                    {
-                        var decal = cell;
-                        decal.Sprite = cell.Decal;
-                        DrawCellSprite(decal, rect, viewCenter);
-                    }
+                    DrawCellDecals(cell, rect, viewCenter);
                 }
 
                 if (_showRevealDebug)
@@ -624,7 +614,7 @@ namespace IdleTower.Editor
                     Coord = coord,
                     InstanceId = entry.FindPropertyRelative("InstanceId").stringValue ?? string.Empty,
                     Sprite = cell.Sprite,
-                    Decal = entry.FindPropertyRelative("Decal")?.objectReferenceValue as Sprite,
+                    Decals = ReadDecals(entry),
                     ContentPos = content,
                     HasBehavior = behavior != null,
                     RevealsNeighbors = behavior != null && behavior.RevealsNeighborsWhenInteractive
@@ -641,10 +631,10 @@ namespace IdleTower.Editor
                 return;
 
             Sprite sprite;
-            Sprite decal = null;
+            Sprite[] decals = null;
             if (!string.IsNullOrEmpty(_templateInstanceId))
             {
-                if (!TryGetTemplateVisual(out sprite, out decal))
+                if (!TryGetTemplateVisual(out sprite, out decals))
                     return;
             }
             else if (_paintDefinition != null)
@@ -660,7 +650,7 @@ namespace IdleTower.Editor
             {
                 Coord = _hoverCoord.Value,
                 Sprite = sprite,
-                Decal = decal,
+                Decals = decals,
                 ContentPos = IsoMapLayout.CoordToAnchored(_hoverCoord.Value, halfX, halfY),
                 Ghost = true
             });
@@ -806,10 +796,39 @@ namespace IdleTower.Editor
             _revealOutlineHeight = -1;
         }
 
-        private bool TryGetTemplateVisual(out Sprite sprite, out Sprite decal)
+        /// <summary>Декали клетки сразу после её спрайта, в порядке списка.</summary>
+        private void DrawCellDecals(PreviewCell cell, Rect previewRect, Vector2 viewCenter)
+        {
+            if (cell.Decals == null)
+                return;
+
+            for (var i = 0; i < cell.Decals.Length; i++)
+            {
+                if (cell.Decals[i] == null)
+                    continue;
+
+                var overlay = cell;
+                overlay.Sprite = cell.Decals[i];
+                DrawCellSprite(overlay, previewRect, viewCenter);
+            }
+        }
+
+        private static Sprite[] ReadDecals(SerializedProperty entry)
+        {
+            var decals = entry.FindPropertyRelative("Decals");
+            if (decals == null || !decals.isArray || decals.arraySize == 0)
+                return null;
+
+            var sprites = new Sprite[decals.arraySize];
+            for (var i = 0; i < decals.arraySize; i++)
+                sprites[i] = decals.GetArrayElementAtIndex(i).objectReferenceValue as Sprite;
+            return sprites;
+        }
+
+        private bool TryGetTemplateVisual(out Sprite sprite, out Sprite[] decals)
         {
             sprite = null;
-            decal = null;
+            decals = null;
             if (_serializedConfig == null || string.IsNullOrEmpty(_templateInstanceId))
                 return false;
 
@@ -826,8 +845,8 @@ namespace IdleTower.Editor
 
                 var cell = entry.FindPropertyRelative("Cell").objectReferenceValue as MapCellDefinition;
                 sprite = cell != null ? cell.Sprite : null;
-                decal = entry.FindPropertyRelative("Decal")?.objectReferenceValue as Sprite;
-                return sprite != null || decal != null;
+                decals = ReadDecals(entry);
+                return sprite != null || decals != null;
             }
 
             return false;

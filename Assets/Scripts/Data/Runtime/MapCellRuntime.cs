@@ -16,8 +16,8 @@ namespace IdleTower.Data.Runtime
         /// <summary>Per-entry конфиг с MapConfig (Raid и др.).</summary>
         public MapCellSiteConfig Site { get; }
 
-        /// <summary>Картинка поверх клетки. На функционал не влияет.</summary>
-        public Sprite Decal { get; }
+        /// <summary>Картинки поверх клетки, в порядке списка. На функционал не влияют.</summary>
+        public Sprite[] Decals { get; }
 
         public RaidSiteConfig RaidSite => Site?.Raid;
 
@@ -26,13 +26,13 @@ namespace IdleTower.Data.Runtime
             MapCellDefinition definition,
             MapCellRuntimeState behaviorState,
             MapCellSiteConfig site = null,
-            Sprite decal = null)
+            Sprite[] decals = null)
         {
             InstanceId = instanceId ?? string.Empty;
             Definition = definition;
             BehaviorState = behaviorState ?? MapCellRuntimeState.Empty;
             Site = site;
-            Decal = decal;
+            Decals = decals;
             Presence = MapPresence.Fog;
         }
     }

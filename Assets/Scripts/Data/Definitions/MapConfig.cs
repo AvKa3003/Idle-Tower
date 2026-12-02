@@ -29,8 +29,8 @@ namespace IdleTower.Data.Definitions
         public Vector2Int Coord;
         public MapCellDefinition Cell;
 
-        [Tooltip("Спрайт поверх клетки. Только картинка этого экземпляра, функционал не меняет.")]
-        public Sprite Decal;
+        [Tooltip("Спрайты поверх клетки, в порядке списка: первый снизу, последний сверху. Только картинка этого экземпляра, функционал не меняет.")]
+        public Sprite[] Decals = Array.Empty<Sprite>();
 
         [Tooltip("Данные экземпляра клетки (Raid / позже другие типы).")]
         public MapCellSiteConfig Site;

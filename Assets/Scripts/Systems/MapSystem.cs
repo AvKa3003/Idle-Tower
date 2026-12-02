@@ -332,7 +332,7 @@ namespace IdleTower.Systems
                 HasFunctionalClick(runtime),
                 CanAcceptClick(runtime),
                 sprite,
-                runtime.Decal);
+                runtime.Decals);
         }
 
         private bool AdvanceActiveRaids(float tickDelta)
@@ -645,7 +645,7 @@ namespace IdleTower.Systems
         public bool HasFunctionalClick { get; }
         public bool CanClick { get; }
         public Sprite Sprite { get; }
-        public Sprite Decal { get; }
+        public Sprite[] Decals { get; }
 
         public MapCellDisplayInfo(
             Vector2Int coord,
@@ -654,7 +654,7 @@ namespace IdleTower.Systems
             bool hasFunctionalClick,
             bool canClick,
             Sprite sprite,
-            Sprite decal)
+            Sprite[] decals)
         {
             Coord = coord;
             Definition = definition;
@@ -662,7 +662,7 @@ namespace IdleTower.Systems
             HasFunctionalClick = hasFunctionalClick;
             CanClick = canClick;
             Sprite = sprite;
-            Decal = decal;
+            Decals = decals;
         }
     }
 }
