@@ -112,7 +112,8 @@ MonoBehaviour:
     Sprite: {fileID: 8289351207146324567, guid: 300cb7c5445fec247bb1ad0f18618802, type: 3}
     Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: -5817049692827048650, guid: 8b9855a2a43b0e742b023f62cac5b3a8, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -322,7 +323,8 @@ MonoBehaviour:
     Sprite: {fileID: 8289351207146324567, guid: 300cb7c5445fec247bb1ad0f18618802, type: 3}
     Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: -7288536233475703776, guid: ba9a202cb5e1fc14eb8a58d795569ee9, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -737,12 +739,14 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: faaebf3089bf44f2b176d0d7666696fb
+  - InstanceId: 46bba6c68e3f4b7d864fdb235d402f00
     Coord: {x: 3, y: -3}
-    Sprite: {fileID: 8289351207146324567, guid: 300cb7c5445fec247bb1ad0f18618802, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: 7182910720311705413, guid: d2e87b85d79d1b34e92845c07809d491, type: 3}
+    - {fileID: -8807845408575412196, guid: a0ce5023ad592d74a9eb874ae30919b1, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -1247,13 +1251,14 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 3f1a80eb81ad4fc481614553ee60fa3c
+  - InstanceId: 9089eebeafaa44d6a4acbde7a144a44c
     Coord: {x: 2, y: -3}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals:
-    - {fileID: 2899502776030209641, guid: f127c70518a01384baf2f5789aeb7bce, type: 3}
+    - {fileID: -6144092082590302894, guid: 179630a36c20a2f43a716c66a90d08a0, type: 3}
+    - {fileID: 2208036629485521600, guid: e2307fbb82b4f4449bdf881d493bc358, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -1278,10 +1283,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: a8e02abf3cf6463090d784c756132ef1
+  - InstanceId: 8f1d469fb7e8420daf0511abc39ec22f
     Coord: {x: 1, y: -3}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals:
     - {fileID: -3501154308392723240, guid: 21705985a9a4a7a40a6a7fce7bb85f83, type: 3}
@@ -1309,12 +1314,14 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 2bbc0d30d89648da83b6bad56b9ebe01
+  - InstanceId: 97590fcc8ee149ab93dca31a806b26e2
     Coord: {x: 1, y: -4}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: 2208036629485521600, guid: e2307fbb82b4f4449bdf881d493bc358, type: 3}
+    - {fileID: -8807845408575412196, guid: a0ce5023ad592d74a9eb874ae30919b1, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -1339,10 +1346,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 1169471b53fc4aec9c5a34a89d1b2533
+  - InstanceId: fba681c697eb46b086e1ef35b69422cf
     Coord: {x: 2, y: -4}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals:
     - {fileID: 7182910720311705413, guid: d2e87b85d79d1b34e92845c07809d491, type: 3}
@@ -1370,12 +1377,13 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 0d453e7f01e049059a13f54a27ef1b77
+  - InstanceId: 59bca55bbca54f5d97058691312e4fab
     Coord: {x: 1, y: -5}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: 7182910720311705413, guid: d2e87b85d79d1b34e92845c07809d491, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -1400,12 +1408,13 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 3c196eaa3bdf44499d51af128cbec6d4
+  - InstanceId: d3faf19d2f814f30a2895af53f368e13
     Coord: {x: 0, y: -5}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: 5512863121063069508, guid: 2c432255565d82544a5c494cb15bc92a, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -1430,12 +1439,13 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 4d75da074953459bbc5343257d936c0f
+  - InstanceId: 6ab04144e5d94e85a23ae4e1945ee232
     Coord: {x: -1, y: -5}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: 2208036629485521600, guid: e2307fbb82b4f4449bdf881d493bc358, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -1460,12 +1470,13 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: fdd57514e2f94ddc8261ff7f09ec1a4d
+  - InstanceId: f4ba6ffd525a4bdab28056880ceeb6ea
     Coord: {x: -1, y: -4}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: -6144092082590302894, guid: 179630a36c20a2f43a716c66a90d08a0, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -1490,12 +1501,13 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 50931b73519446318e321bfcd3682d8b
+  - InstanceId: 40454fc624bd4110b6318df2a351837f
     Coord: {x: 0, y: -4}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: -6144092082590302894, guid: 179630a36c20a2f43a716c66a90d08a0, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -1520,10 +1532,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: c4f618bd03464f4882a85fd1745f41e1
+  - InstanceId: 3448dd0e639d42b384ec17c2381b4a42
     Coord: {x: -2, y: -4}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -1550,10 +1562,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 9f58d1847fe94af9bcc0576c0caf02db
+  - InstanceId: 91489ca6e1464bf99950f8d80b0755ee
     Coord: {x: -3, y: -4}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -1580,12 +1592,13 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: b76791cdc81e4229a37a79fef4ff5244
+  - InstanceId: 4ef2a6979e874fa08b86f6bb85a48d61
     Coord: {x: -3, y: -3}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: 470249063900082429, guid: 87559a4848f2c32438f4dcf86e679c54, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -1610,12 +1623,13 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 83f9d1dd210c4984bbe972360804741c
+  - InstanceId: f857c2d9561841ab9b16cb6c01d6d59c
     Coord: {x: -3, y: -2}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: -3673695189361446513, guid: dd8b87cb08124884781c265bfd40f406, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -1640,12 +1654,13 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: e77483b2d595401da799b31d8d26e4a8
+  - InstanceId: 382f10f95cda46ad846c2e62c340f7d7
     Coord: {x: -2, y: -3}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: 2899502776030209641, guid: f127c70518a01384baf2f5789aeb7bce, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -1670,12 +1685,13 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 3f14bd044f87463e886fc621d1d48c19
+  - InstanceId: fa0c3e4fca844ff7bbd30bc0e5339356
     Coord: {x: -3, y: -1}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: -3673695189361446513, guid: dd8b87cb08124884781c265bfd40f406, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -1700,12 +1716,13 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 74827555649645ccbccc4904daaf91f6
+  - InstanceId: 38d90d30f6a940e8b2a672f8c574cf45
     Coord: {x: -3, y: 0}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: -3673695189361446513, guid: dd8b87cb08124884781c265bfd40f406, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -1730,12 +1747,13 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 4b09cb0214a1408180b6037e1b479747
+  - InstanceId: 843e469fba584dc2bb1b9ae1c5367468
     Coord: {x: -3, y: 1}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: -3673695189361446513, guid: dd8b87cb08124884781c265bfd40f406, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -1760,12 +1778,13 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 363e9b99857e44e9bca5bb6a4915008f
+  - InstanceId: bfe8336e000347bd943794bd1f3e3efc
     Coord: {x: -3, y: 2}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: 2208036629485521600, guid: e2307fbb82b4f4449bdf881d493bc358, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -1790,12 +1809,13 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 1a983daad24b4e509f22de33b8abdd82
+  - InstanceId: 3596eb80606b46f48806f58d578c7b5e
     Coord: {x: -2, y: 2}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: 5512863121063069508, guid: 2c432255565d82544a5c494cb15bc92a, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -1820,12 +1840,13 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 87fb04d5304746c2a831d87b956cfcfa
+  - InstanceId: 017373bd4078482dbbe0432fdb63c05e
     Coord: {x: -1, y: 3}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: 2208036629485521600, guid: e2307fbb82b4f4449bdf881d493bc358, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -1850,12 +1871,13 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: fbb87449ef0b4b759caac77348080c2a
+  - InstanceId: d96b18d6c92b40bb8206160c09390e16
     Coord: {x: 0, y: 3}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: 5512863121063069508, guid: 2c432255565d82544a5c494cb15bc92a, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -1880,12 +1902,13 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 8391a940a7ca4abea06ffe888cbc01ed
+  - InstanceId: a6c277118f694052a03384d852eb3c77
     Coord: {x: -1, y: 2}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: 7182910720311705413, guid: d2e87b85d79d1b34e92845c07809d491, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -1910,10 +1933,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 48afdcbf21af495b984bfc5f66a9b174
+  - InstanceId: 6cc9c90284154c28bf367f556bd6a471
     Coord: {x: -2, y: 3}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -1940,10 +1963,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 32190425ff784b74b5bceee7f7ae539b
+  - InstanceId: 0232bac783f144438faa4b5281a8738c
     Coord: {x: -1, y: 4}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -1970,10 +1993,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 9e501af8e6be4c76a00c2bd91bcc5b5d
+  - InstanceId: 0f861bd6e4ec4922bd00b0e84a41a9eb
     Coord: {x: 0, y: 4}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -2000,10 +2023,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 650890d855b94c58a6c3c67f65906c6a
+  - InstanceId: 3fc8a557a210441aa54471e9e072697a
     Coord: {x: 1, y: 4}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -2030,12 +2053,13 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: b36e41996d2c48e6997691cc32f4213c
+  - InstanceId: 6a4b0cbad7314d809cb04291522e5221
     Coord: {x: 1, y: 3}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: 6127245830193547196, guid: 68e97e7cfd8d0cd4b8adfd3caa85f31f, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -2060,10 +2084,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 426edaa160a14a8089dfb9fbdde0d572
+  - InstanceId: 161e032bae4e41768c4d8357c89be1b3
     Coord: {x: 2, y: 3}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -2090,10 +2114,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: da7aac86b9ca44359a18878db9ce54b9
+  - InstanceId: a85102fd6b414b939a73350bb9d83af8
     Coord: {x: 3, y: 3}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -2120,10 +2144,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 4e5559739b524cd488a9940dd0e62652
+  - InstanceId: a7b9aab836d747559e25adda6aa7e00b
     Coord: {x: 3, y: 2}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -2150,12 +2174,13 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 719f91e6a3554cae9cde414f97d821c6
+  - InstanceId: bd210c77021644bcba7f3ca3b7ab3897
     Coord: {x: 2, y: 2}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: 6127245830193547196, guid: 68e97e7cfd8d0cd4b8adfd3caa85f31f, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -2180,220 +2205,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: c5c8c597b35049089082ed1faf5c1a2d
+  - InstanceId: 18f8479c500547c2a36c9dfd6d666741
     Coord: {x: 1, y: 2}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
-    DisplayName: 
-    Decals: []
-    Site:
-      Raid:
-        PreCapture:
-          RequiredUnits: []
-          RequiredStrength: 0
-          Duration:
-            Minutes: 0
-            Seconds: 0
-          Rewards: []
-        MaxCompletedRaids: 1
-        CaptureRewards: []
-        PostCaptureMode: 0
-        FarmConfig:
-          RequiredUnits: []
-          RequiredStrength: 0
-          Duration:
-            Minutes: 0
-            Seconds: 0
-          Rewards: []
-        PassiveInterval:
-          Minutes: 0
-          Seconds: 0
-        PassiveRewards: []
-        CapturedSprite: {fileID: 0}
-  - InstanceId: 008304dd4df94727b3cb5d737c597ddc
-    Coord: {x: 2, y: 1}
-    Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
-    DisplayName: 
-    Decals: []
-    Site:
-      Raid:
-        PreCapture:
-          RequiredUnits: []
-          RequiredStrength: 0
-          Duration:
-            Minutes: 0
-            Seconds: 0
-          Rewards: []
-        MaxCompletedRaids: 1
-        CaptureRewards: []
-        PostCaptureMode: 0
-        FarmConfig:
-          RequiredUnits: []
-          RequiredStrength: 0
-          Duration:
-            Minutes: 0
-            Seconds: 0
-          Rewards: []
-        PassiveInterval:
-          Minutes: 0
-          Seconds: 0
-        PassiveRewards: []
-        CapturedSprite: {fileID: 0}
-  - InstanceId: 6fb91121d5d04667addc35a80a74fecf
-    Coord: {x: 3, y: 1}
-    Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
-    DisplayName: 
-    Decals: []
-    Site:
-      Raid:
-        PreCapture:
-          RequiredUnits: []
-          RequiredStrength: 0
-          Duration:
-            Minutes: 0
-            Seconds: 0
-          Rewards: []
-        MaxCompletedRaids: 1
-        CaptureRewards: []
-        PostCaptureMode: 0
-        FarmConfig:
-          RequiredUnits: []
-          RequiredStrength: 0
-          Duration:
-            Minutes: 0
-            Seconds: 0
-          Rewards: []
-        PassiveInterval:
-          Minutes: 0
-          Seconds: 0
-        PassiveRewards: []
-        CapturedSprite: {fileID: 0}
-  - InstanceId: 55e230c55a64481b9e08e5c240265336
-    Coord: {x: 4, y: 1}
-    Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
-    DisplayName: 
-    Decals: []
-    Site:
-      Raid:
-        PreCapture:
-          RequiredUnits: []
-          RequiredStrength: 0
-          Duration:
-            Minutes: 0
-            Seconds: 0
-          Rewards: []
-        MaxCompletedRaids: 1
-        CaptureRewards: []
-        PostCaptureMode: 0
-        FarmConfig:
-          RequiredUnits: []
-          RequiredStrength: 0
-          Duration:
-            Minutes: 0
-            Seconds: 0
-          Rewards: []
-        PassiveInterval:
-          Minutes: 0
-          Seconds: 0
-        PassiveRewards: []
-        CapturedSprite: {fileID: 0}
-  - InstanceId: 848e7ab72c6d4271bc8abfa56b96b0a1
-    Coord: {x: 4, y: 0}
-    Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
-    DisplayName: 
-    Decals: []
-    Site:
-      Raid:
-        PreCapture:
-          RequiredUnits: []
-          RequiredStrength: 0
-          Duration:
-            Minutes: 0
-            Seconds: 0
-          Rewards: []
-        MaxCompletedRaids: 1
-        CaptureRewards: []
-        PostCaptureMode: 0
-        FarmConfig:
-          RequiredUnits: []
-          RequiredStrength: 0
-          Duration:
-            Minutes: 0
-            Seconds: 0
-          Rewards: []
-        PassiveInterval:
-          Minutes: 0
-          Seconds: 0
-        PassiveRewards: []
-        CapturedSprite: {fileID: 0}
-  - InstanceId: b056d594d6d44699bc3ce2a346eaa8f3
-    Coord: {x: 4, y: -1}
-    Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
-    DisplayName: 
-    Decals: []
-    Site:
-      Raid:
-        PreCapture:
-          RequiredUnits: []
-          RequiredStrength: 0
-          Duration:
-            Minutes: 0
-            Seconds: 0
-          Rewards: []
-        MaxCompletedRaids: 1
-        CaptureRewards: []
-        PostCaptureMode: 0
-        FarmConfig:
-          RequiredUnits: []
-          RequiredStrength: 0
-          Duration:
-            Minutes: 0
-            Seconds: 0
-          Rewards: []
-        PassiveInterval:
-          Minutes: 0
-          Seconds: 0
-        PassiveRewards: []
-        CapturedSprite: {fileID: 0}
-  - InstanceId: 31b6f09af3e34d52a1e11c8839966b4c
-    Coord: {x: 3, y: -1}
-    Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
-    DisplayName: 
-    Decals: []
-    Site:
-      Raid:
-        PreCapture:
-          RequiredUnits: []
-          RequiredStrength: 0
-          Duration:
-            Minutes: 0
-            Seconds: 0
-          Rewards: []
-        MaxCompletedRaids: 1
-        CaptureRewards: []
-        PostCaptureMode: 0
-        FarmConfig:
-          RequiredUnits: []
-          RequiredStrength: 0
-          Duration:
-            Minutes: 0
-            Seconds: 0
-          Rewards: []
-        PassiveInterval:
-          Minutes: 0
-          Seconds: 0
-        PassiveRewards: []
-        CapturedSprite: {fileID: 0}
-  - InstanceId: 49c18088a90c411e8ac399a732f0553b
-    Coord: {x: 3, y: -2}
-    Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals:
     - {fileID: -4145453288440042574, guid: 21676792719eb46418330c6f08925b41, type: 3}
@@ -2421,12 +2236,231 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 3f4a4dbcfa3a4da4b7b9f174defbc222
+  - InstanceId: 65292831d16243d7a4cefa420eabd392
+    Coord: {x: 2, y: 1}
+    Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
+    DisplayName: 
+    Decals:
+    - {fileID: -4145453288440042574, guid: 21676792719eb46418330c6f08925b41, type: 3}
+    Site:
+      Raid:
+        PreCapture:
+          RequiredUnits: []
+          RequiredStrength: 0
+          Duration:
+            Minutes: 0
+            Seconds: 0
+          Rewards: []
+        MaxCompletedRaids: 1
+        CaptureRewards: []
+        PostCaptureMode: 0
+        FarmConfig:
+          RequiredUnits: []
+          RequiredStrength: 0
+          Duration:
+            Minutes: 0
+            Seconds: 0
+          Rewards: []
+        PassiveInterval:
+          Minutes: 0
+          Seconds: 0
+        PassiveRewards: []
+        CapturedSprite: {fileID: 0}
+  - InstanceId: 35f35f44cbd745ceb46b796befa4b5c9
+    Coord: {x: 3, y: 1}
+    Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
+    DisplayName: 
+    Decals:
+    - {fileID: 5512863121063069508, guid: 2c432255565d82544a5c494cb15bc92a, type: 3}
+    Site:
+      Raid:
+        PreCapture:
+          RequiredUnits: []
+          RequiredStrength: 0
+          Duration:
+            Minutes: 0
+            Seconds: 0
+          Rewards: []
+        MaxCompletedRaids: 1
+        CaptureRewards: []
+        PostCaptureMode: 0
+        FarmConfig:
+          RequiredUnits: []
+          RequiredStrength: 0
+          Duration:
+            Minutes: 0
+            Seconds: 0
+          Rewards: []
+        PassiveInterval:
+          Minutes: 0
+          Seconds: 0
+        PassiveRewards: []
+        CapturedSprite: {fileID: 0}
+  - InstanceId: c5ce299e46b24391bd37bd5fbbad859b
+    Coord: {x: 4, y: 1}
+    Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
+    DisplayName: 
+    Decals:
+    - {fileID: 6127245830193547196, guid: 68e97e7cfd8d0cd4b8adfd3caa85f31f, type: 3}
+    Site:
+      Raid:
+        PreCapture:
+          RequiredUnits: []
+          RequiredStrength: 0
+          Duration:
+            Minutes: 0
+            Seconds: 0
+          Rewards: []
+        MaxCompletedRaids: 1
+        CaptureRewards: []
+        PostCaptureMode: 0
+        FarmConfig:
+          RequiredUnits: []
+          RequiredStrength: 0
+          Duration:
+            Minutes: 0
+            Seconds: 0
+          Rewards: []
+        PassiveInterval:
+          Minutes: 0
+          Seconds: 0
+        PassiveRewards: []
+        CapturedSprite: {fileID: 0}
+  - InstanceId: 623b99b7b22e45b8a809aed8eae42edd
+    Coord: {x: 4, y: 0}
+    Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
+    DisplayName: 
+    Decals:
+    - {fileID: 2809125435921084144, guid: 22df2397166497743a0d53ed31bcf645, type: 3}
+    Site:
+      Raid:
+        PreCapture:
+          RequiredUnits: []
+          RequiredStrength: 0
+          Duration:
+            Minutes: 0
+            Seconds: 0
+          Rewards: []
+        MaxCompletedRaids: 1
+        CaptureRewards: []
+        PostCaptureMode: 0
+        FarmConfig:
+          RequiredUnits: []
+          RequiredStrength: 0
+          Duration:
+            Minutes: 0
+            Seconds: 0
+          Rewards: []
+        PassiveInterval:
+          Minutes: 0
+          Seconds: 0
+        PassiveRewards: []
+        CapturedSprite: {fileID: 0}
+  - InstanceId: c22a764d7e43435fb60943b8ccf5b6b8
+    Coord: {x: 4, y: -1}
+    Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
+    DisplayName: 
+    Decals:
+    - {fileID: -8807845408575412196, guid: a0ce5023ad592d74a9eb874ae30919b1, type: 3}
+    Site:
+      Raid:
+        PreCapture:
+          RequiredUnits: []
+          RequiredStrength: 0
+          Duration:
+            Minutes: 0
+            Seconds: 0
+          Rewards: []
+        MaxCompletedRaids: 1
+        CaptureRewards: []
+        PostCaptureMode: 0
+        FarmConfig:
+          RequiredUnits: []
+          RequiredStrength: 0
+          Duration:
+            Minutes: 0
+            Seconds: 0
+          Rewards: []
+        PassiveInterval:
+          Minutes: 0
+          Seconds: 0
+        PassiveRewards: []
+        CapturedSprite: {fileID: 0}
+  - InstanceId: d7e9228f23a94417ab986b1cf0ba2671
+    Coord: {x: 3, y: -1}
+    Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
+    DisplayName: 
+    Decals:
+    - {fileID: -3501154308392723240, guid: 21705985a9a4a7a40a6a7fce7bb85f83, type: 3}
+    Site:
+      Raid:
+        PreCapture:
+          RequiredUnits: []
+          RequiredStrength: 0
+          Duration:
+            Minutes: 0
+            Seconds: 0
+          Rewards: []
+        MaxCompletedRaids: 1
+        CaptureRewards: []
+        PostCaptureMode: 0
+        FarmConfig:
+          RequiredUnits: []
+          RequiredStrength: 0
+          Duration:
+            Minutes: 0
+            Seconds: 0
+          Rewards: []
+        PassiveInterval:
+          Minutes: 0
+          Seconds: 0
+        PassiveRewards: []
+        CapturedSprite: {fileID: 0}
+  - InstanceId: e4e521b6361b46edae92a1958438de19
+    Coord: {x: 3, y: -2}
+    Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
+    DisplayName: 
+    Decals:
+    - {fileID: 2809125435921084144, guid: 22df2397166497743a0d53ed31bcf645, type: 3}
+    - {fileID: 2208036629485521600, guid: e2307fbb82b4f4449bdf881d493bc358, type: 3}
+    Site:
+      Raid:
+        PreCapture:
+          RequiredUnits: []
+          RequiredStrength: 0
+          Duration:
+            Minutes: 0
+            Seconds: 0
+          Rewards: []
+        MaxCompletedRaids: 1
+        CaptureRewards: []
+        PostCaptureMode: 0
+        FarmConfig:
+          RequiredUnits: []
+          RequiredStrength: 0
+          Duration:
+            Minutes: 0
+            Seconds: 0
+          Rewards: []
+        PassiveInterval:
+          Minutes: 0
+          Seconds: 0
+        PassiveRewards: []
+        CapturedSprite: {fileID: 0}
+  - InstanceId: ebfb1c5a8a44403b9a67d38d46ad4668
     Coord: {x: 4, y: -2}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: 5512863121063069508, guid: 2c432255565d82544a5c494cb15bc92a, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -2451,10 +2485,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: f81dba12cdfd4c3f93d74ac087568c9a
+  - InstanceId: 302e26be0f7a4b0cac4e8357af5575a5
     Coord: {x: 5, y: -1}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -2481,12 +2515,13 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 35aef2502a00486eaff2183e05a3846e
+  - InstanceId: ba6e81290ffb4e16bfa21a2c404b02a1
     Coord: {x: 5, y: -2}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: 6127245830193547196, guid: 68e97e7cfd8d0cd4b8adfd3caa85f31f, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -2511,12 +2546,13 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 0558e314ceac4f269d848918f8ed3214
+  - InstanceId: 949921d25ae5424bab46e0f1e253ea85
     Coord: {x: 5, y: -3}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: 2809125435921084144, guid: 22df2397166497743a0d53ed31bcf645, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -2541,12 +2577,13 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: ec37b39879ee4e618c8c218e2c14aa99
+  - InstanceId: 0592f8a08ac4484391683ff0f6626bff
     Coord: {x: 5, y: -4}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: 2809125435921084144, guid: 22df2397166497743a0d53ed31bcf645, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -2571,12 +2608,13 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 1189ffd2c13d40249578ee11ea402160
+  - InstanceId: d891837e5b004ec78e755b1e4d941200
     Coord: {x: 5, y: -5}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: 2809125435921084144, guid: 22df2397166497743a0d53ed31bcf645, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -2601,10 +2639,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 6aee90d55ec4407e92c12ccbea7c3dbe
+  - InstanceId: 01464afabdbd4b6588a8e9edbc6f67ff
     Coord: {x: 5, y: 0}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -2631,10 +2669,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: f65285c2609e4b2ab3bcf5fbe8545ab4
+  - InstanceId: 35861a845aa34a87804f5220ad4b96da
     Coord: {x: 6, y: -4}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -2661,10 +2699,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 07f1504252b344188719053a72f48c4c
+  - InstanceId: 60488697bb31498f9b2165a5d55bdd9a
     Coord: {x: 6, y: -3}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -2691,10 +2729,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 3d18a728793044bdb10c7348add1eb8b
+  - InstanceId: 0b5cf2d4a7394bc690002c5fbda337ab
     Coord: {x: 6, y: -2}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -2721,10 +2759,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: dd7262e4f715412fbb0be569d4f4ae81
+  - InstanceId: f9cdad27efc44a2687586ea47ca258c0
     Coord: {x: 6, y: -1}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -2751,10 +2789,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 6202fdcfaf874a8384619caf69704e27
+  - InstanceId: 535d2b1c656a48f481b730408eb3746f
     Coord: {x: 6, y: 0}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -2781,10 +2819,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 502c90d44e5246e78f673e02f513fdc8
+  - InstanceId: 20933e4a89d04d23a98371031c916745
     Coord: {x: 6, y: 1}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -2811,10 +2849,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 4f93a3a4ebe2422ca98fb5c9e1ff4c09
+  - InstanceId: d2f1e223408346bdb92dab4319f22df9
     Coord: {x: 7, y: -1}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -2841,10 +2879,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 77a0d4b483644a0d944eece8ff7e7a59
+  - InstanceId: bb6894b40aac4dc58053d4f703e2c0a2
     Coord: {x: 7, y: -2}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -2871,10 +2909,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: cd2d1eee3e4f4fd0af6342824e1fc172
+  - InstanceId: 934482b03b7c427f9a13e9e8f876a006
     Coord: {x: 5, y: 1}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -2901,10 +2939,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 08c7d7d441ff427baa4400928cdb1f97
+  - InstanceId: 8104bd085c964486a7aa9dc5ed4a26a7
     Coord: {x: 5, y: 2}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -2931,10 +2969,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 80a3d24188f346b29dbd86e4a08d9cf5
+  - InstanceId: d2c00ede468445d682be28e1b01dfaef
     Coord: {x: 7, y: 1}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -2961,10 +2999,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 85acee699424424e8ebcbcba1ebaead3
+  - InstanceId: 8c2611992b004767a3fef853a6abe21f
     Coord: {x: 7, y: 0}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -2991,10 +3029,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 2c134459bfd14b03b37e145eb74855da
+  - InstanceId: c41ef7fde567473fb3c0829a19d414f0
     Coord: {x: 4, y: 2}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -3021,10 +3059,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 4d6c22eea4734ded840eea51ece91517
+  - InstanceId: ad566196ff224b81b2ca753c139a0532
     Coord: {x: 4, y: 3}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -3051,10 +3089,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 38872d97d1434b6cab5b7729ba62ac4d
+  - InstanceId: aca5834356b04d35985d58901d53d08e
     Coord: {x: 2, y: 4}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -3081,10 +3119,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 48f27715334a4391b6ebfb51197466ba
+  - InstanceId: 25442d234c0b4e6da7ee02293d2b0f6e
     Coord: {x: 3, y: 4}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -3111,10 +3149,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: d7c215eeff4649a8897810c8776f7ef4
+  - InstanceId: 2dc214947e9346ee891c5fd2704d8d86
     Coord: {x: 4, y: 4}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -3141,10 +3179,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 9d3b2c72ed584ee7b6ec796c45fdecae
+  - InstanceId: 3b0f144b28594a4e9fcd5011afa848e5
     Coord: {x: 3, y: 5}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -3171,10 +3209,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: c23521fcebda4758a846090f8d21ab21
+  - InstanceId: 52d4fe04ace642389a3022f3b3219f6f
     Coord: {x: 2, y: 5}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -3201,10 +3239,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: a91d2da48d134a199a5f28fbef80a001
+  - InstanceId: fb8b263341b746fda4218eab50c0928d
     Coord: {x: 5, y: 4}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -3231,10 +3269,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: b048234e48664d6da41c366e8ac0a368
+  - InstanceId: 273c2f2d5a344a3c87a5c9c5d55e804c
     Coord: {x: 5, y: 3}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -3261,10 +3299,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 588e72df09cf469a913fa327175c9ec8
+  - InstanceId: 3ba92102b53541c9ac5584dedf09183e
     Coord: {x: 6, y: 3}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -3291,10 +3329,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 807cd15193bf4b948509c8942b0088e0
+  - InstanceId: 431b245ab60a49b59c9245bd8d4e92d5
     Coord: {x: 6, y: 2}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -3321,10 +3359,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: f0b78330eb7a41d485b23c703d1af223
+  - InstanceId: c0cf18d0ea4242a095d341e4a2119f9a
     Coord: {x: 0, y: 5}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -3351,10 +3389,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 0da9aa71d9ab4c88860e6bec6139ecf9
+  - InstanceId: c2e5bbd2b80f44e2b0a1cd5414eb8622
     Coord: {x: 1, y: 5}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -3381,10 +3419,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 93e7abbfa4dd41d7b7a4e7c127c34393
+  - InstanceId: ff1ea09a0de648929f37c2d840fee673
     Coord: {x: -1, y: 5}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -3411,10 +3449,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 11e9712500e149358e4ef6b4456f1546
+  - InstanceId: ad28bad801b347d0bfb846e2817a2b99
     Coord: {x: -2, y: 4}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -3441,10 +3479,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 74b601fee09a48a9858aa36fb8f1f5db
+  - InstanceId: 3a03a1ce046849828073976dc8b626c2
     Coord: {x: -3, y: 3}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -3471,10 +3509,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: de7bcfaf54534882bac6d477dba85e2b
+  - InstanceId: d8f5454fafde4972b331af70593fdd89
     Coord: {x: -4, y: 2}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -3501,10 +3539,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: d88dfae5538d4e44a15d7200eddeee3e
+  - InstanceId: e8bc022384234f4185534c94246870df
     Coord: {x: -5, y: 1}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -3531,10 +3569,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 202895902f6c42129623033d7f246f1f
+  - InstanceId: 41b25ae0aef945759e43548f55ed0fba
     Coord: {x: -4, y: 1}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -3561,10 +3599,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 74ae547b562f4071b5ecf7948e3a4cdc
+  - InstanceId: 694f27169ece439289d593415268feac
     Coord: {x: -4, y: 0}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -3591,10 +3629,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: fa5ec9667ed4445bbc2179927c81a051
+  - InstanceId: d18fab57759f4331b7f93da694257793
     Coord: {x: -5, y: 0}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -3621,10 +3659,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 799082b2ca924c49b08638d909fbfe6b
+  - InstanceId: 82d54211fcc94eaaa36ab9d8e544e900
     Coord: {x: -5, y: -1}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -3651,10 +3689,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: fec852c443624d6e86cf4ae62210045f
+  - InstanceId: 8e52fae5397b49cd96c142ebd591cd45
     Coord: {x: -5, y: 2}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -3681,10 +3719,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 7d7113dddbeb4201a77d4cf8cbcd2125
+  - InstanceId: 15c78a68e1344d109f21d0e7e6f07d69
     Coord: {x: -4, y: -1}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -3711,10 +3749,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 925de989ae0647c19d0df1f8ef8bc7a6
+  - InstanceId: c451b44b0559459eb35609ced04f597d
     Coord: {x: -4, y: -2}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -3741,10 +3779,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 2b81e8fe011f4ea2a848195159b7a200
+  - InstanceId: 9ffeaac92b0e4237bdf865d33ff31883
     Coord: {x: -5, y: -2}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -3771,10 +3809,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: e440f8af30894835b8f376330a2e5adc
+  - InstanceId: 68fd5539c5804db9a5e55fb61df594a8
     Coord: {x: -5, y: -3}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -3801,10 +3839,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 4ab66e08faab48519826ad972045f536
+  - InstanceId: 2a89a7d7698a471c8847fcb5fbd58ed8
     Coord: {x: -4, y: -4}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -3831,10 +3869,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 011b28703a544382ab8144e4cf279e17
+  - InstanceId: c84d5ef9d7964fc5928f8477a36a3177
     Coord: {x: -3, y: -5}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -3861,10 +3899,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: dc6e4b1110d440a9819d4393cb9bc9d0
+  - InstanceId: 075bf13e6ca741fb8e9798c9b29c461b
     Coord: {x: -2, y: -5}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -3891,12 +3929,13 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 7bed4e24a4b941129aeb505dbe8e910e
+  - InstanceId: 294f80ce1267450c99fe31bb52a9293c
     Coord: {x: -1, y: -6}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: 7182910720311705413, guid: d2e87b85d79d1b34e92845c07809d491, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -3921,10 +3960,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 7b606098de8c435ca7409705892e2842
+  - InstanceId: 1afe431cc4df4196bd74e576482cd922
     Coord: {x: -2, y: -6}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -3951,10 +3990,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: bf46b5e287ce4a25bbe3cf6d9bd0aab1
+  - InstanceId: 301f5ef482de40f0aef131b85066da8e
     Coord: {x: -4, y: -5}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -3981,10 +4020,10 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: b57cc5fd6b6546e3a897baaca8e65b64
+  - InstanceId: 200292346926411bb5ce1c0d0a58c4e9
     Coord: {x: -5, y: -4}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
     Site:
@@ -4011,12 +4050,345 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 5e12daeff15046b9b78b3f12a8e0695b
+  - InstanceId: f8fbcdc148454b739083cdea92c7192d
     Coord: {x: -4, y: -3}
     Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
-    Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
     DisplayName: 
     Decals: []
+    Site:
+      Raid:
+        PreCapture:
+          RequiredUnits: []
+          RequiredStrength: 0
+          Duration:
+            Minutes: 0
+            Seconds: 0
+          Rewards: []
+        MaxCompletedRaids: 1
+        CaptureRewards: []
+        PostCaptureMode: 0
+        FarmConfig:
+          RequiredUnits: []
+          RequiredStrength: 0
+          Duration:
+            Minutes: 0
+            Seconds: 0
+          Rewards: []
+        PassiveInterval:
+          Minutes: 0
+          Seconds: 0
+        PassiveRewards: []
+        CapturedSprite: {fileID: 0}
+  - InstanceId: ab45fbadb9ef44719b78487bbd380cf4
+    Coord: {x: -4, y: 4}
+    Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
+    DisplayName: 
+    Decals: []
+    Site:
+      Raid:
+        PreCapture:
+          RequiredUnits: []
+          RequiredStrength: 0
+          Duration:
+            Minutes: 0
+            Seconds: 0
+          Rewards: []
+        MaxCompletedRaids: 1
+        CaptureRewards: []
+        PostCaptureMode: 0
+        FarmConfig:
+          RequiredUnits: []
+          RequiredStrength: 0
+          Duration:
+            Minutes: 0
+            Seconds: 0
+          Rewards: []
+        PassiveInterval:
+          Minutes: 0
+          Seconds: 0
+        PassiveRewards: []
+        CapturedSprite: {fileID: 0}
+  - InstanceId: 285d13ecb8384f308eaba5a42c17b090
+    Coord: {x: -3, y: 4}
+    Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
+    DisplayName: 
+    Decals: []
+    Site:
+      Raid:
+        PreCapture:
+          RequiredUnits: []
+          RequiredStrength: 0
+          Duration:
+            Minutes: 0
+            Seconds: 0
+          Rewards: []
+        MaxCompletedRaids: 1
+        CaptureRewards: []
+        PostCaptureMode: 0
+        FarmConfig:
+          RequiredUnits: []
+          RequiredStrength: 0
+          Duration:
+            Minutes: 0
+            Seconds: 0
+          Rewards: []
+        PassiveInterval:
+          Minutes: 0
+          Seconds: 0
+        PassiveRewards: []
+        CapturedSprite: {fileID: 0}
+  - InstanceId: adb08ca9afc44d928046c894d3b8d231
+    Coord: {x: -4, y: -6}
+    Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
+    DisplayName: 
+    Decals: []
+    Site:
+      Raid:
+        PreCapture:
+          RequiredUnits: []
+          RequiredStrength: 0
+          Duration:
+            Minutes: 0
+            Seconds: 0
+          Rewards: []
+        MaxCompletedRaids: 1
+        CaptureRewards: []
+        PostCaptureMode: 0
+        FarmConfig:
+          RequiredUnits: []
+          RequiredStrength: 0
+          Duration:
+            Minutes: 0
+            Seconds: 0
+          Rewards: []
+        PassiveInterval:
+          Minutes: 0
+          Seconds: 0
+        PassiveRewards: []
+        CapturedSprite: {fileID: 0}
+  - InstanceId: 5eb704561b34400f9800365ad804c173
+    Coord: {x: -5, y: -5}
+    Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
+    DisplayName: 
+    Decals: []
+    Site:
+      Raid:
+        PreCapture:
+          RequiredUnits: []
+          RequiredStrength: 0
+          Duration:
+            Minutes: 0
+            Seconds: 0
+          Rewards: []
+        MaxCompletedRaids: 1
+        CaptureRewards: []
+        PostCaptureMode: 0
+        FarmConfig:
+          RequiredUnits: []
+          RequiredStrength: 0
+          Duration:
+            Minutes: 0
+            Seconds: 0
+          Rewards: []
+        PassiveInterval:
+          Minutes: 0
+          Seconds: 0
+        PassiveRewards: []
+        CapturedSprite: {fileID: 0}
+  - InstanceId: 3752db10475a4ca490cbf9b462c8f326
+    Coord: {x: -5, y: 3}
+    Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
+    DisplayName: 
+    Decals: []
+    Site:
+      Raid:
+        PreCapture:
+          RequiredUnits: []
+          RequiredStrength: 0
+          Duration:
+            Minutes: 0
+            Seconds: 0
+          Rewards: []
+        MaxCompletedRaids: 1
+        CaptureRewards: []
+        PostCaptureMode: 0
+        FarmConfig:
+          RequiredUnits: []
+          RequiredStrength: 0
+          Duration:
+            Minutes: 0
+            Seconds: 0
+          Rewards: []
+        PassiveInterval:
+          Minutes: 0
+          Seconds: 0
+        PassiveRewards: []
+        CapturedSprite: {fileID: 0}
+  - InstanceId: 0839ff0827e7424797bde361e3b4d515
+    Coord: {x: -4, y: 3}
+    Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
+    DisplayName: 
+    Decals: []
+    Site:
+      Raid:
+        PreCapture:
+          RequiredUnits: []
+          RequiredStrength: 0
+          Duration:
+            Minutes: 0
+            Seconds: 0
+          Rewards: []
+        MaxCompletedRaids: 1
+        CaptureRewards: []
+        PostCaptureMode: 0
+        FarmConfig:
+          RequiredUnits: []
+          RequiredStrength: 0
+          Duration:
+            Minutes: 0
+            Seconds: 0
+          Rewards: []
+        PassiveInterval:
+          Minutes: 0
+          Seconds: 0
+        PassiveRewards: []
+        CapturedSprite: {fileID: 0}
+  - InstanceId: 89988ad8d2dd4f5093d620676d9fb797
+    Coord: {x: -3, y: -6}
+    Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
+    DisplayName: 
+    Decals: []
+    Site:
+      Raid:
+        PreCapture:
+          RequiredUnits: []
+          RequiredStrength: 0
+          Duration:
+            Minutes: 0
+            Seconds: 0
+          Rewards: []
+        MaxCompletedRaids: 1
+        CaptureRewards: []
+        PostCaptureMode: 0
+        FarmConfig:
+          RequiredUnits: []
+          RequiredStrength: 0
+          Duration:
+            Minutes: 0
+            Seconds: 0
+          Rewards: []
+        PassiveInterval:
+          Minutes: 0
+          Seconds: 0
+        PassiveRewards: []
+        CapturedSprite: {fileID: 0}
+  - InstanceId: 8efa5f5423344d4490f088bfe5a39cb4
+    Coord: {x: -3, y: -7}
+    Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
+    DisplayName: 
+    Decals: []
+    Site:
+      Raid:
+        PreCapture:
+          RequiredUnits: []
+          RequiredStrength: 0
+          Duration:
+            Minutes: 0
+            Seconds: 0
+          Rewards: []
+        MaxCompletedRaids: 1
+        CaptureRewards: []
+        PostCaptureMode: 0
+        FarmConfig:
+          RequiredUnits: []
+          RequiredStrength: 0
+          Duration:
+            Minutes: 0
+            Seconds: 0
+          Rewards: []
+        PassiveInterval:
+          Minutes: 0
+          Seconds: 0
+        PassiveRewards: []
+        CapturedSprite: {fileID: 0}
+  - InstanceId: a6361629046e438cbd06e52b3a8b8011
+    Coord: {x: -2, y: -7}
+    Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
+    DisplayName: 
+    Decals:
+    - {fileID: 7182910720311705413, guid: d2e87b85d79d1b34e92845c07809d491, type: 3}
+    Site:
+      Raid:
+        PreCapture:
+          RequiredUnits: []
+          RequiredStrength: 0
+          Duration:
+            Minutes: 0
+            Seconds: 0
+          Rewards: []
+        MaxCompletedRaids: 1
+        CaptureRewards: []
+        PostCaptureMode: 0
+        FarmConfig:
+          RequiredUnits: []
+          RequiredStrength: 0
+          Duration:
+            Minutes: 0
+            Seconds: 0
+          Rewards: []
+        PassiveInterval:
+          Minutes: 0
+          Seconds: 0
+        PassiveRewards: []
+        CapturedSprite: {fileID: 0}
+  - InstanceId: e1929a7efbe74db0a81d0797c6d578c5
+    Coord: {x: 5, y: -6}
+    Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
+    DisplayName: 
+    Decals:
+    - {fileID: 2809125435921084144, guid: 22df2397166497743a0d53ed31bcf645, type: 3}
+    Site:
+      Raid:
+        PreCapture:
+          RequiredUnits: []
+          RequiredStrength: 0
+          Duration:
+            Minutes: 0
+            Seconds: 0
+          Rewards: []
+        MaxCompletedRaids: 1
+        CaptureRewards: []
+        PostCaptureMode: 0
+        FarmConfig:
+          RequiredUnits: []
+          RequiredStrength: 0
+          Duration:
+            Minutes: 0
+            Seconds: 0
+          Rewards: []
+        PassiveInterval:
+          Minutes: 0
+          Seconds: 0
+        PassiveRewards: []
+        CapturedSprite: {fileID: 0}
+  - InstanceId: d013d6f530d541f187bfd5eb0c8d57d0
+    Coord: {x: 5, y: -7}
+    Sprite: {fileID: 7864191323736939943, guid: 12ce258accb90fd40a585a7edce72356, type: 3}
+    Behavior: {fileID: 11400000, guid: 5ef9f6de7dcfd2442b0463f65535fd5b, type: 2}
+    DisplayName: 
+    Decals:
+    - {fileID: 2809125435921084144, guid: 22df2397166497743a0d53ed31bcf645, type: 3}
     Site:
       Raid:
         PreCapture:

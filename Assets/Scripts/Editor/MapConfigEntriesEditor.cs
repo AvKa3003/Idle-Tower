@@ -18,6 +18,7 @@ namespace IdleTower.Editor
             Vector2Int coord,
             Sprite sprite,
             MapCellBehaviorBase behavior,
+            bool replace,
             out string instanceId)
         {
             instanceId = string.Empty;
@@ -29,19 +30,24 @@ namespace IdleTower.Editor
             if (entries == null)
                 return false;
 
-            // Занятый coord не меняется: через Paint не заменяется.
-            if (FindIndexByCoord(entries, coord) >= 0)
+            var occupiedIndex = FindIndexByCoord(entries, coord);
+            if (occupiedIndex >= 0 && !replace)
                 return false;
 
             instanceId = MapConfigInstanceIdUtility.CreateInstanceId();
-            var newIndex = entries.arraySize;
-            entries.arraySize = newIndex + 1;
-            WriteNewEntry(
-                entries.GetArrayElementAtIndex(newIndex),
-                coord,
-                sprite,
-                behavior,
-                instanceId);
+            SerializedProperty destination;
+            if (occupiedIndex >= 0)
+            {
+                destination = entries.GetArrayElementAtIndex(occupiedIndex);
+            }
+            else
+            {
+                var newIndex = entries.arraySize;
+                entries.arraySize = newIndex + 1;
+                destination = entries.GetArrayElementAtIndex(newIndex);
+            }
+
+            WriteNewEntry(destination, coord, sprite, behavior, instanceId);
             so.ApplyModifiedProperties();
             return true;
         }
@@ -83,6 +89,7 @@ namespace IdleTower.Editor
             SerializedObject so,
             Vector2Int coord,
             string templateInstanceId,
+            bool replace,
             out string instanceId,
             out string error)
         {
@@ -102,7 +109,8 @@ namespace IdleTower.Editor
                 return false;
             }
 
-            if (FindIndexByCoord(entries, coord) >= 0)
+            var occupiedIndex = FindIndexByCoord(entries, coord);
+            if (occupiedIndex >= 0 && !replace)
             {
                 error = $"Paint: {coord} занята.";
                 return false;
@@ -115,17 +123,28 @@ namespace IdleTower.Editor
                 return false;
             }
 
-            instanceId = MapConfigInstanceIdUtility.CreateInstanceId();
-            var newIndex = entries.arraySize;
-            entries.arraySize = newIndex + 1;
             var source = entries.GetArrayElementAtIndex(sourceIndex);
-            var destination = entries.GetArrayElementAtIndex(newIndex);
             var template = source.boxedValue as MapConfigEntry;
             var copy = template == null
                 ? new MapConfigEntry()
                 : JsonUtility.FromJson<MapConfigEntry>(JsonUtility.ToJson(template));
+
+            instanceId = MapConfigInstanceIdUtility.CreateInstanceId();
             copy.InstanceId = instanceId;
             copy.Coord = coord;
+
+            SerializedProperty destination;
+            if (occupiedIndex >= 0)
+            {
+                destination = entries.GetArrayElementAtIndex(occupiedIndex);
+            }
+            else
+            {
+                var newIndex = entries.arraySize;
+                entries.arraySize = newIndex + 1;
+                destination = entries.GetArrayElementAtIndex(newIndex);
+            }
+
             destination.boxedValue = copy;
             so.ApplyModifiedProperties();
             return true;

@@ -154,7 +154,7 @@ namespace IdleTower.Editor
                     TryBindConfig(next);
 
                 DrawToolToggle(MapEditTool.Select, "Select", "ЛКМ: выбрать клетку. Горячая клавиша 1.");
-                DrawToolToggle(MapEditTool.Paint, "Paint", "ЛКМ / drag: поставить Cell на пустой coord. Занятая клетка не меняется. Горячая клавиша 2.");
+                DrawToolToggle(MapEditTool.Paint, "Paint", "ЛКМ / drag: поставить на пустой coord. Shift+ЛКМ / drag: полностью заменить занятую. Горячая клавиша 2.");
                 DrawToolToggle(MapEditTool.Erase, "Erase", "ЛКМ / drag: удалить клетку. Горячая клавиша 3.");
                 DrawToolToggle(MapEditTool.Move, "Move", "ЛКМ по клетке → ЛКМ по пустому coord. InstanceId не меняется. Горячая клавиша 4.");
                 DrawToolToggle(MapEditTool.Sample, "Sample", "Пипетка: ЛКМ копирует клетку в шаблон кисти. Горячая клавиша 5.", 64f);
@@ -191,7 +191,7 @@ namespace IdleTower.Editor
                     "• Select / Paint / Erase / Move / Sample: 1–5\n" +
                     "• Select: ЛКМ по клетке\n" +
                     "• Sample: ЛКМ копирует клетку. Дальше Paint ставит копии, InstanceId новый. Смена инструмента снимает sample\n" +
-                    "• Paint: ЛКМ / drag по пустому coord (нужен Brush или Sample). Занято — без изменений\n" +
+                    "• Paint: ЛКМ / drag по пустому coord (нужен Brush или Sample). Shift — полная замена занятой\n" +
                     "• Erase: ЛКМ / drag\n" +
                     "• Move: ЛКМ pick → ЛКМ пустой coord (занято — запрет)\n" +
                     "• Esc: снять select\n" +
@@ -621,7 +621,9 @@ namespace IdleTower.Editor
         /// <summary>Призрак кисти в том же порядке глубины, что и клетки.</summary>
         private void AppendPaintGhost(float halfX, float halfY)
         {
-            if (_tool != MapEditTool.Paint || !_hoverCoord.HasValue || _hoverOccupied)
+            if (_tool != MapEditTool.Paint || !_hoverCoord.HasValue)
+                return;
+            if (_hoverOccupied && !Event.current.shift)
                 return;
 
             Sprite sprite;
@@ -1113,8 +1115,8 @@ namespace IdleTower.Editor
             {
                 MapEditTool.Sample => "Пан: СКМ / Alt+ЛКМ   ·   Зум: колесо   ·   Sample: ЛКМ по клетке",
                 MapEditTool.Paint => string.IsNullOrEmpty(_templateInstanceId)
-                    ? "Пан: СКМ / Alt+ЛКМ   ·   Зум: колесо   ·   Paint: ЛКМ / drag по пустому coord"
-                    : "Пан: СКМ / Alt+ЛКМ   ·   Зум: колесо   ·   Paint: копия sampled-клетки",
+                    ? "Пан: СКМ / Alt+ЛКМ   ·   Зум: колесо   ·   Paint: пустой coord · Shift — заменить"
+                    : "Пан: СКМ / Alt+ЛКМ   ·   Зум: колесо   ·   Paint: копия sample · Shift — заменить",
                 MapEditTool.Erase => "Пан: СКМ / Alt+ЛКМ   ·   Зум: колесо   ·   Erase: ЛКМ / drag",
                 MapEditTool.Move => "Пан: СКМ / Alt+ЛКМ   ·   Зум: колесо   ·   Move: pick → пустой coord",
                 _ => "Пан: СКМ / Alt+ЛКМ   ·   Зум: колесо   ·   Select: ЛКМ"
@@ -1186,38 +1188,49 @@ namespace IdleTower.Editor
                 return false;
             }
 
-            if (_coordToEntry.ContainsKey(coord))
+            var replace = Event.current.shift;
+            var occupied = _coordToEntry.ContainsKey(coord);
+            if (occupied && !replace)
             {
-                _statusHint = $"Paint: {coord} занята.";
+                _statusHint = $"Paint: {coord} занята. Shift — заменить.";
                 return false;
             }
 
+            var previousId = occupied ? InstanceIdAt(_coordToEntry[coord]) : string.Empty;
             if (!MapConfigEntriesEditor.TryPaintCell(
                     _serializedConfig,
                     coord,
                     _paintSprite,
                     MapDefaultPaintBehavior.FindOrWarn(),
+                    replace,
                     out var instanceId))
                 return false;
 
+            if (!string.IsNullOrEmpty(previousId) && _templateInstanceId == previousId)
+                _templateInstanceId = string.Empty;
+
             SetSelectedInstanceId(instanceId, true);
-            _statusHint = $"add {coord}";
+            _statusHint = occupied ? $"replace {coord}" : $"add {coord}";
             MarkSessionDirty();
             return true;
         }
 
         private bool PaintFromTemplate(Vector2Int coord)
         {
-            if (_coordToEntry.ContainsKey(coord))
+            var replace = Event.current.shift;
+            var occupied = _coordToEntry.ContainsKey(coord);
+            if (occupied && !replace)
             {
-                _statusHint = $"Paint: {coord} занята.";
+                _statusHint = $"Paint: {coord} занята. Shift — заменить.";
                 return false;
             }
 
+            var previousId = occupied ? InstanceIdAt(_coordToEntry[coord]) : string.Empty;
             if (!MapConfigEntriesEditor.TryPaintCopy(
                     _serializedConfig,
                     coord,
                     _templateInstanceId,
+                    replace,
                     out var instanceId,
                     out var error))
             {
@@ -1228,8 +1241,11 @@ namespace IdleTower.Editor
                 return false;
             }
 
+            if (!string.IsNullOrEmpty(previousId) && _templateInstanceId == previousId)
+                _templateInstanceId = instanceId;
+
             SetSelectedInstanceId(instanceId, true);
-            _statusHint = $"add {coord}";
+            _statusHint = occupied ? $"replace {coord}" : $"add {coord}";
             MarkSessionDirty();
             return true;
         }
@@ -1325,9 +1341,15 @@ namespace IdleTower.Editor
             switch (_tool)
             {
                 case MapEditTool.Paint:
-                    color = _hoverOccupied
-                        ? new Color(1f, 0.7f, 0.25f, 0.95f)
-                        : new Color(0.4f, 1f, 0.55f, 0.9f);
+                    if (!_hoverOccupied)
+                    {
+                        color = new Color(0.4f, 1f, 0.55f, 0.9f);
+                        return;
+                    }
+
+                    color = Event.current.shift
+                        ? new Color(1f, 0.55f, 0.2f, 0.95f)
+                        : new Color(1f, 0.7f, 0.25f, 0.95f);
                     return;
                 case MapEditTool.Erase:
                     color = _hoverOccupied
