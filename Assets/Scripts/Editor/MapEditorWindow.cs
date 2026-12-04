@@ -89,6 +89,7 @@ namespace IdleTower.Editor
                 _serializedConfig = new SerializedObject(_config);
             DropCellsWithoutSprite();
             Undo.undoRedoPerformed += OnUndoRedo;
+            MapEditorSelection.Changed += OnExternalSelectionChanged;
             SyncUnsavedFlag();
             PublishSelection(false);
         }
@@ -97,9 +98,24 @@ namespace IdleTower.Editor
         {
             DestroyRevealOutline();
             Undo.undoRedoPerformed -= OnUndoRedo;
+            MapEditorSelection.Changed -= OnExternalSelectionChanged;
             // Закрытие окна: Unity спросит через hasUnsavedChanges + SaveChanges/DiscardChanges.
             if (ReferenceEquals(MapEditorSelection.Window, this))
                 MapEditorSelection.Clear();
+        }
+
+        /// <summary>Project снял выбор клетки — убрать outline в превью.</summary>
+        private void OnExternalSelectionChanged()
+        {
+            if (!ReferenceEquals(MapEditorSelection.Window, this))
+                return;
+
+            var id = MapEditorSelection.InstanceId ?? string.Empty;
+            if (_selectedInstanceId == id)
+                return;
+
+            _selectedInstanceId = id;
+            Repaint();
         }
 
         /// <summary>Правка в Inspector того же MapConfig. На диск пишет только Save.</summary>

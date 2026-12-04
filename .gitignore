@@ -17,6 +17,9 @@
 # Autosave / crash recovery scenes (не коммитить)
 /[Aa]ssets/_Recovery/
 
+# TMP: fallback-атлас пересобирается сам при новых символах
+/[Aa]ssets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset
+
 # By default unity supports Blender asset imports; *.blend1 не нужны в VCS
 *.blend1
 *.blend1.meta

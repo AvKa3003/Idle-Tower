@@ -7,8 +7,7 @@ using UnityEngine;
 namespace IdleTower.Editor
 {
     /// <summary>
-    /// Inspector MapConfig: выбранная в Map Editor entry, иначе настройки карты.
-    /// Список entries — только без выбранной клетки, свёрнутый foldout «All».
+    /// Inspector MapConfig: либо выбранная в Map Editor клетка, либо настройки карты.
     /// </summary>
     [CustomEditor(typeof(MapConfig))]
     public sealed class MapConfigEditor : UnityEditor.Editor

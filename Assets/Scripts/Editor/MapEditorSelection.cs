@@ -1,12 +1,16 @@
 using System;
 using IdleTower.Data.Definitions;
+using UnityEditor;
+using UnityEngine;
 
 namespace IdleTower.Editor
 {
     /// <summary>
     /// Какая entry Map Editor сейчас показывает в Inspector.
     /// Ключ — instanceId, не индекс массива: Paint/Erase сдвигают индексы.
+    /// Клик по Project снимает выбор клетки: Inspector показывает настройки MapConfig.
     /// </summary>
+    [InitializeOnLoad]
     internal static class MapEditorSelection
     {
         public static MapEditorWindow Window { get; private set; }
@@ -14,6 +18,13 @@ namespace IdleTower.Editor
         public static string InstanceId { get; private set; } = string.Empty;
 
         public static event Action Changed;
+
+        private static EditorWindow _lastFocused;
+
+        static MapEditorSelection()
+        {
+            EditorApplication.update += TrackProjectFocus;
+        }
 
         public static void Set(MapEditorWindow window, MapConfig config, string instanceId)
         {
@@ -29,6 +40,15 @@ namespace IdleTower.Editor
             Changed?.Invoke();
         }
 
+        public static void ClearCell()
+        {
+            if (string.IsNullOrEmpty(InstanceId))
+                return;
+
+            InstanceId = string.Empty;
+            Changed?.Invoke();
+        }
+
         public static void Clear()
         {
             if (Window == null && Config == null && string.IsNullOrEmpty(InstanceId))
@@ -38,6 +58,21 @@ namespace IdleTower.Editor
             Config = null;
             InstanceId = string.Empty;
             Changed?.Invoke();
+        }
+
+        private static void TrackProjectFocus()
+        {
+            var focused = EditorWindow.focusedWindow;
+            if (focused == _lastFocused)
+                return;
+
+            _lastFocused = focused;
+            if (focused == null)
+                return;
+
+            // Клик по файлам в Project: больше не показываем клетку в Inspector.
+            if (focused.GetType().Name.Contains("ProjectBrowser"))
+                ClearCell();
         }
     }
 }
