@@ -19,10 +19,12 @@ MonoBehaviour:
   entries:
   - InstanceId: 7cd1d47b920d4765ba65678dbcfcfa36
     Coord: {x: 0, y: 0}
-    Sprite: {fileID: 4433539168102762298, guid: c6bebd24d6c134743986a14873a79826, type: 3}
+    Sprite: {fileID: 8289351207146324567, guid: 300cb7c5445fec247bb1ad0f18618802, type: 3}
     Behavior: {fileID: 11400000, guid: c3c5e831c8d373e46bcf903c7ef6ff14, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: -8325363920803070805, guid: 731f6febaf31aca429234f8e20a3af7b, type: 3}
+    - {fileID: -3979377369653323550, guid: fc4516cfe3ad273439d36d008db86cf8, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -47,12 +49,13 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 3302b299aaba4400bdb561280947f2b9
+  - InstanceId: 61a9749c053b41fbad034894f7f081ff
     Coord: {x: 0, y: 1}
     Sprite: {fileID: 8289351207146324567, guid: 300cb7c5445fec247bb1ad0f18618802, type: 3}
     Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: -793372024, guid: df46cf19a0425eb4599209f97dcd9edc, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -82,7 +85,8 @@ MonoBehaviour:
     Sprite: {fileID: 8289351207146324567, guid: 300cb7c5445fec247bb1ad0f18618802, type: 3}
     Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: -676430257, guid: 5f8530959c18bc44ab95ff08a2d15747, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -113,6 +117,7 @@ MonoBehaviour:
     Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
     DisplayName: 
     Decals:
+    - {fileID: -8325363920803070805, guid: 731f6febaf31aca429234f8e20a3af7b, type: 3}
     - {fileID: -5817049692827048650, guid: 8b9855a2a43b0e742b023f62cac5b3a8, type: 3}
     Site:
       Raid:
@@ -143,7 +148,10 @@ MonoBehaviour:
     Sprite: {fileID: 8289351207146324567, guid: 300cb7c5445fec247bb1ad0f18618802, type: 3}
     Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: -4918633236544327528, guid: 07c73d58b7fbb6045875d61e98346359, type: 3}
+    - {fileID: -377681219, guid: 445a6eb3b1facce499daed33be1dbd1f, type: 3}
+    - {fileID: 107550771814881173, guid: ae48e0e391583b2438ce81a46d0ea282, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -173,7 +181,9 @@ MonoBehaviour:
     Sprite: {fileID: 8289351207146324567, guid: 300cb7c5445fec247bb1ad0f18618802, type: 3}
     Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: 643896992943757789, guid: c8a7d11a975a51646b7696e56f051cfd, type: 3}
+    - {fileID: -793372024, guid: df46cf19a0425eb4599209f97dcd9edc, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -203,7 +213,9 @@ MonoBehaviour:
     Sprite: {fileID: 8289351207146324567, guid: 300cb7c5445fec247bb1ad0f18618802, type: 3}
     Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: -6472515244133071109, guid: 0c5de1293b6d9f24cab6b9efcd255c06, type: 3}
+    - {fileID: 1917624631, guid: a1480c0e0d6eaa0488459de7da63ae33, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -233,7 +245,8 @@ MonoBehaviour:
     Sprite: {fileID: 8289351207146324567, guid: 300cb7c5445fec247bb1ad0f18618802, type: 3}
     Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: 45205030, guid: f500857344de23a439f4b738bcc41c7a, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -263,7 +276,8 @@ MonoBehaviour:
     Sprite: {fileID: 8289351207146324567, guid: 300cb7c5445fec247bb1ad0f18618802, type: 3}
     Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: -793372024, guid: df46cf19a0425eb4599209f97dcd9edc, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -293,7 +307,8 @@ MonoBehaviour:
     Sprite: {fileID: 8289351207146324567, guid: 300cb7c5445fec247bb1ad0f18618802, type: 3}
     Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: -1926921823360217335, guid: 1604c19c20c7bd34ebe3ff52e5528f03, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -324,6 +339,7 @@ MonoBehaviour:
     Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
     DisplayName: 
     Decals:
+    - {fileID: -6008904539995096532, guid: 506659e412e4e184b8a89bd03b0e1508, type: 3}
     - {fileID: -7288536233475703776, guid: ba9a202cb5e1fc14eb8a58d795569ee9, type: 3}
     Site:
       Raid:
@@ -354,7 +370,9 @@ MonoBehaviour:
     Sprite: {fileID: 8289351207146324567, guid: 300cb7c5445fec247bb1ad0f18618802, type: 3}
     Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: -8449379497791351527, guid: 4dd301d9f3181cb48b5c8d6d233b51f2, type: 3}
+    - {fileID: 1255306672, guid: 8eaa4270cbae3744bb8ebf7d41caf702, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -384,7 +402,8 @@ MonoBehaviour:
     Sprite: {fileID: 8289351207146324567, guid: 300cb7c5445fec247bb1ad0f18618802, type: 3}
     Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: -793372024, guid: df46cf19a0425eb4599209f97dcd9edc, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -414,7 +433,8 @@ MonoBehaviour:
     Sprite: {fileID: 8289351207146324567, guid: 300cb7c5445fec247bb1ad0f18618802, type: 3}
     Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: -793372024, guid: df46cf19a0425eb4599209f97dcd9edc, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -444,7 +464,10 @@ MonoBehaviour:
     Sprite: {fileID: 8289351207146324567, guid: 300cb7c5445fec247bb1ad0f18618802, type: 3}
     Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: 6424573432040031886, guid: a006095d4feb00a4facf240963dd59c1, type: 3}
+    - {fileID: 1268597248, guid: 72128e9b39016b9498ead20862409836, type: 3}
+    - {fileID: 107550771814881173, guid: ae48e0e391583b2438ce81a46d0ea282, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -474,7 +497,8 @@ MonoBehaviour:
     Sprite: {fileID: 8289351207146324567, guid: 300cb7c5445fec247bb1ad0f18618802, type: 3}
     Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: -377681219, guid: 445a6eb3b1facce499daed33be1dbd1f, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -499,12 +523,13 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: e7f978a5c48d4bbba1723e89015d13f3
+  - InstanceId: 6a8cd501fd6e403ea9c1b7b82a99cd3e
     Coord: {x: -2, y: -2}
     Sprite: {fileID: 8289351207146324567, guid: 300cb7c5445fec247bb1ad0f18618802, type: 3}
     Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: -793372024, guid: df46cf19a0425eb4599209f97dcd9edc, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -534,7 +559,8 @@ MonoBehaviour:
     Sprite: {fileID: 8289351207146324567, guid: 300cb7c5445fec247bb1ad0f18618802, type: 3}
     Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: 1917624631, guid: a1480c0e0d6eaa0488459de7da63ae33, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -619,12 +645,13 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: dcdd6f4c5c2d4bd98d08c54ed9ffe36a
+  - InstanceId: f275ceecfced440d9364ead9a35d7637
     Coord: {x: 0, y: 2}
     Sprite: {fileID: 8289351207146324567, guid: 300cb7c5445fec247bb1ad0f18618802, type: 3}
     Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: -793372024, guid: df46cf19a0425eb4599209f97dcd9edc, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -654,7 +681,8 @@ MonoBehaviour:
     Sprite: {fileID: 8289351207146324567, guid: 300cb7c5445fec247bb1ad0f18618802, type: 3}
     Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: 45205030, guid: f500857344de23a439f4b738bcc41c7a, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -684,7 +712,8 @@ MonoBehaviour:
     Sprite: {fileID: 8289351207146324567, guid: 300cb7c5445fec247bb1ad0f18618802, type: 3}
     Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: 1062962783727827243, guid: 9f84dba4bfe183d4eb7961f5dd5c0c31, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -709,12 +738,13 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: f5308a090b904f5c8781fc091e87aef0
+  - InstanceId: b6ff1d48f8c44e7dbb6bf1d00615b707
     Coord: {x: 2, y: -5}
     Sprite: {fileID: 8289351207146324567, guid: 300cb7c5445fec247bb1ad0f18618802, type: 3}
     Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: -793372024, guid: df46cf19a0425eb4599209f97dcd9edc, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -747,6 +777,7 @@ MonoBehaviour:
     Decals:
     - {fileID: 7182910720311705413, guid: d2e87b85d79d1b34e92845c07809d491, type: 3}
     - {fileID: -8807845408575412196, guid: a0ce5023ad592d74a9eb874ae30919b1, type: 3}
+    - {fileID: 530715119, guid: 878df5cd420bef04f8ea1ccf4b7d06e8, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -831,12 +862,13 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 50e0b1b4107044f78231b67f92d2a4b1
+  - InstanceId: 3650e85d2b204c54a337fa1f29d5a8fb
     Coord: {x: 1, y: -6}
     Sprite: {fileID: 8289351207146324567, guid: 300cb7c5445fec247bb1ad0f18618802, type: 3}
     Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: -793372024, guid: df46cf19a0425eb4599209f97dcd9edc, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -861,12 +893,13 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: 70b30b9f31074c6c8c12d3def15f0f7f
+  - InstanceId: 5d49955316394080a70a216ca2f98793
     Coord: {x: 0, y: -6}
     Sprite: {fileID: 8289351207146324567, guid: 300cb7c5445fec247bb1ad0f18618802, type: 3}
     Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: -793372024, guid: df46cf19a0425eb4599209f97dcd9edc, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -1041,12 +1074,13 @@ MonoBehaviour:
           Seconds: 0
         PassiveRewards: []
         CapturedSprite: {fileID: 0}
-  - InstanceId: a2536ac3f72044e0ba64c3250829b53a
+  - InstanceId: a5d939d0ce204a7f94b0651cc2f30046
     Coord: {x: 2, y: -6}
     Sprite: {fileID: 8289351207146324567, guid: 300cb7c5445fec247bb1ad0f18618802, type: 3}
     Behavior: {fileID: 11400000, guid: 4946e0f7c11ea4543bfa45896bf533e7, type: 2}
     DisplayName: 
-    Decals: []
+    Decals:
+    - {fileID: -793372024, guid: df46cf19a0425eb4599209f97dcd9edc, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -1259,6 +1293,7 @@ MonoBehaviour:
     Decals:
     - {fileID: -6144092082590302894, guid: 179630a36c20a2f43a716c66a90d08a0, type: 3}
     - {fileID: 2208036629485521600, guid: e2307fbb82b4f4449bdf881d493bc358, type: 3}
+    - {fileID: -2062429173414049124, guid: 04030a9087defcb41a73b79000362568, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -1290,6 +1325,7 @@ MonoBehaviour:
     DisplayName: 
     Decals:
     - {fileID: -3501154308392723240, guid: 21705985a9a4a7a40a6a7fce7bb85f83, type: 3}
+    - {fileID: 45205030, guid: f500857344de23a439f4b738bcc41c7a, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -1322,6 +1358,7 @@ MonoBehaviour:
     Decals:
     - {fileID: 2208036629485521600, guid: e2307fbb82b4f4449bdf881d493bc358, type: 3}
     - {fileID: -8807845408575412196, guid: a0ce5023ad592d74a9eb874ae30919b1, type: 3}
+    - {fileID: -2062429173414049124, guid: 04030a9087defcb41a73b79000362568, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -1353,6 +1390,7 @@ MonoBehaviour:
     DisplayName: 
     Decals:
     - {fileID: 7182910720311705413, guid: d2e87b85d79d1b34e92845c07809d491, type: 3}
+    - {fileID: 1255306672, guid: 8eaa4270cbae3744bb8ebf7d41caf702, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -1384,6 +1422,7 @@ MonoBehaviour:
     DisplayName: 
     Decals:
     - {fileID: 7182910720311705413, guid: d2e87b85d79d1b34e92845c07809d491, type: 3}
+    - {fileID: 1255306672, guid: 8eaa4270cbae3744bb8ebf7d41caf702, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -1415,6 +1454,7 @@ MonoBehaviour:
     DisplayName: 
     Decals:
     - {fileID: 5512863121063069508, guid: 2c432255565d82544a5c494cb15bc92a, type: 3}
+    - {fileID: 1917624631, guid: a1480c0e0d6eaa0488459de7da63ae33, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -1600,6 +1640,7 @@ MonoBehaviour:
     DisplayName: 
     Decals:
     - {fileID: 470249063900082429, guid: 87559a4848f2c32438f4dcf86e679c54, type: 3}
+    - {fileID: 107550771814881173, guid: ae48e0e391583b2438ce81a46d0ea282, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -1631,6 +1672,7 @@ MonoBehaviour:
     DisplayName: 
     Decals:
     - {fileID: -3673695189361446513, guid: dd8b87cb08124884781c265bfd40f406, type: 3}
+    - {fileID: -676430257, guid: 5f8530959c18bc44ab95ff08a2d15747, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -1662,6 +1704,8 @@ MonoBehaviour:
     DisplayName: 
     Decals:
     - {fileID: 2899502776030209641, guid: f127c70518a01384baf2f5789aeb7bce, type: 3}
+    - {fileID: 107550771814881173, guid: ae48e0e391583b2438ce81a46d0ea282, type: 3}
+    - {fileID: 530715119, guid: 878df5cd420bef04f8ea1ccf4b7d06e8, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -1848,6 +1892,7 @@ MonoBehaviour:
     DisplayName: 
     Decals:
     - {fileID: 2208036629485521600, guid: e2307fbb82b4f4449bdf881d493bc358, type: 3}
+    - {fileID: -2062429173414049124, guid: 04030a9087defcb41a73b79000362568, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -1879,6 +1924,7 @@ MonoBehaviour:
     DisplayName: 
     Decals:
     - {fileID: 5512863121063069508, guid: 2c432255565d82544a5c494cb15bc92a, type: 3}
+    - {fileID: 1917624631, guid: a1480c0e0d6eaa0488459de7da63ae33, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -1910,6 +1956,8 @@ MonoBehaviour:
     DisplayName: 
     Decals:
     - {fileID: 7182910720311705413, guid: d2e87b85d79d1b34e92845c07809d491, type: 3}
+    - {fileID: 107550771814881173, guid: ae48e0e391583b2438ce81a46d0ea282, type: 3}
+    - {fileID: -2062429173414049124, guid: 04030a9087defcb41a73b79000362568, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -2061,6 +2109,7 @@ MonoBehaviour:
     DisplayName: 
     Decals:
     - {fileID: 6127245830193547196, guid: 68e97e7cfd8d0cd4b8adfd3caa85f31f, type: 3}
+    - {fileID: 942325793, guid: 949db7002e5dc5e46bbf4d399372b344, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -2182,6 +2231,7 @@ MonoBehaviour:
     DisplayName: 
     Decals:
     - {fileID: 6127245830193547196, guid: 68e97e7cfd8d0cd4b8adfd3caa85f31f, type: 3}
+    - {fileID: 942325793, guid: 949db7002e5dc5e46bbf4d399372b344, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -2213,6 +2263,7 @@ MonoBehaviour:
     DisplayName: 
     Decals:
     - {fileID: -4145453288440042574, guid: 21676792719eb46418330c6f08925b41, type: 3}
+    - {fileID: -377681219, guid: 445a6eb3b1facce499daed33be1dbd1f, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -2244,6 +2295,7 @@ MonoBehaviour:
     DisplayName: 
     Decals:
     - {fileID: -4145453288440042574, guid: 21676792719eb46418330c6f08925b41, type: 3}
+    - {fileID: 1268597248, guid: 72128e9b39016b9498ead20862409836, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -2368,6 +2420,7 @@ MonoBehaviour:
     DisplayName: 
     Decals:
     - {fileID: -8807845408575412196, guid: a0ce5023ad592d74a9eb874ae30919b1, type: 3}
+    - {fileID: 530715119, guid: 878df5cd420bef04f8ea1ccf4b7d06e8, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -2399,6 +2452,7 @@ MonoBehaviour:
     DisplayName: 
     Decals:
     - {fileID: -3501154308392723240, guid: 21705985a9a4a7a40a6a7fce7bb85f83, type: 3}
+    - {fileID: 219065833, guid: 62d043ad270a4eb438e005e3b59159e3, type: 3}
     Site:
       Raid:
         PreCapture:
@@ -3937,6 +3991,7 @@ MonoBehaviour:
     DisplayName: 
     Decals:
     - {fileID: 7182910720311705413, guid: d2e87b85d79d1b34e92845c07809d491, type: 3}
+    - {fileID: 1255306672, guid: 8eaa4270cbae3744bb8ebf7d41caf702, type: 3}
     Site:
       Raid:
         PreCapture:

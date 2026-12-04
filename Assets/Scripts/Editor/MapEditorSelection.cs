@@ -8,7 +8,7 @@ namespace IdleTower.Editor
     /// <summary>
     /// Какая entry Map Editor сейчас показывает в Inspector.
     /// Ключ — instanceId, не индекс массива: Paint/Erase сдвигают индексы.
-    /// Клик по Project снимает выбор клетки: Inspector показывает настройки MapConfig.
+    /// Выбор клетки снимается только когда в Project выбран сам MapConfig.
     /// </summary>
     [InitializeOnLoad]
     internal static class MapEditorSelection
@@ -70,9 +70,14 @@ namespace IdleTower.Editor
             if (focused == null)
                 return;
 
-            // Клик по файлам в Project: больше не показываем клетку в Inspector.
-            if (focused.GetType().Name.Contains("ProjectBrowser"))
+            if (!focused.GetType().Name.Contains("ProjectBrowser"))
+                return;
+
+            if (Selection.activeObject != null
+                && ReferenceEquals(Selection.activeObject, Config))
+            {
                 ClearCell();
+            }
         }
     }
 }
